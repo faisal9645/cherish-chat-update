@@ -1,10 +1,10 @@
 {
-  "versionCode": 379,
-  "versionName": "1.8.207",
-  "tagName": "v1.8.207-379",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.207-379/app_update_379.apk",
-  "assetSize": 24251232,
-  "sha256": "42a91a8536766d9c80e9454b59883417cdb48f02abcd82c2033ab7313b1b98d5",
-  "releaseNotes": "Cherish v1.8.207 (Build 379):\n• Added romantic sticker pack, GIF picker, and global inbox lanes with local time, pin, and mute\n• Strengthened PIN lockout and app security protections\n• Bug fixes and release build stability improvements",
-  "releaseDate": "2026-12-09T19:03:30Z"
+  "versionCode": 380,
+  "versionName": "1.8.208",
+  "tagName": "v1.8.208-380",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.208-380/app_update_380.apk",
+  "assetSize": 24326201,
+  "sha256": "00e947d0287b637f9b802351ae232ac0d566704ccd134106f1d9e4c94e6bb57f",
+  "releaseNotes": "Cherish v1.8.208 (Build 380):\n• Enabled Couple E2EE with 60-digit Safety Number verification\n• Added View-Once photos and videos with per-chat disappearing message timers\n• Added per-chat wallpapers, bubble accent colors, custom quick reactions, and inline polls\n• Added on-device voice-note transcripts, Photo Tree chat jump, home shortcuts, and Love & Us widget",
+  "releaseDate": "2026-12-09T20:23:07Z"
 }
