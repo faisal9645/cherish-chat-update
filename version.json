@@ -1,0 +1,10 @@
+{
+  "versionCode": 379,
+  "versionName": "1.8.207",
+  "tagName": "v1.8.207-379",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.207-379/app_update_379.apk",
+  "assetSize": 24251232,
+  "sha256": "42a91a8536766d9c80e9454b59883417cdb48f02abcd82c2033ab7313b1b98d5",
+  "releaseNotes": "Cherish v1.8.207 (Build 379):\n• Added romantic sticker pack, GIF picker, and global inbox lanes with local time, pin, and mute\n• Strengthened PIN lockout and app security protections\n• Bug fixes and release build stability improvements",
+  "releaseDate": "2026-12-09T19:03:30Z"
+}
