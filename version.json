@@ -1,10 +1,10 @@
 {
-  "versionCode": 382,
-  "versionName": "1.8.210",
-  "tagName": "v1.8.210-382",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.210-382/app_update_382.apk",
-  "assetSize": 24195398,
-  "sha256": "9d037180e3aa5552aa58ec56f4cca5ece6ec4636fd6e22ec077641bfad2a54da",
-  "releaseNotes": "Cherish v1.8.210 (Build 382):\n• Added app-wide Appearance Studio with custom accent themes (including Classic Blue), app icon styles, bubble shapes, and chat message layout options.\n• Made Cherish Chat an exclusive two-person space for linked partners, with a Status Viewers & Likers hub for other connections.\n• Added rich text formatting, tap-to-reveal text and media spoilers, quick slash snippets (/), and interactive shared checklists.\n• Added pause/resume & preview for voice notes, in-app photo editor with HD mode, Message Info timestamps, meetup location pins, and typing/read receipt toggles.\n• Improved release build stability and notification compatibility across Cherish apps.",
-  "releaseDate": "2026-12-10T12:18:12Z"
+  "versionCode": 383,
+  "versionName": "1.8.211",
+  "tagName": "v1.8.211-383",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.211-383/app_update_383.apk",
+  "assetSize": 24201698,
+  "sha256": "968d932b40ef7bf0642319694f75d450baa639696f63281ce889eec99fec17ac",
+  "releaseNotes": "Cherish v1.8.211 (Build 383):\n• Fixed OTA update verification and signed releases consistently for reliable in-app updates\n• Faster contact inbox sync, smoother chat scrolling, and persistent spoiler reveal state\n• Smoother photo markup drawing with proper orientation support and active GPS location lookup",
+  "releaseDate": "2026-12-10T14:15:00Z"
 }
