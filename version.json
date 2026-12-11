@@ -1,10 +1,10 @@
 {
-  "versionCode": 384,
-  "versionName": "1.8.212",
-  "tagName": "v1.8.212-384",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.212-384/app_update_384.apk",
-  "assetSize": 24254709,
-  "sha256": "de4276dfae700f3b428a81fc341dbe7a828d7f3ecc1086c87b257dbc06a4f84b",
-  "releaseNotes": "Cherish v1.8.212 (Build 384):\n• Preview chat colors and wallpapers while customizing a conversation.\n• Added Berry and Crimson launcher icons and new icon designs to match your theme.\n• Removed the floating screenshot shortcut.",
-  "releaseDate": "2026-12-11T07:33:10Z"
+  "versionCode": 385,
+  "versionName": "1.8.213",
+  "tagName": "v1.8.213-385",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.213-385/app_update_385.apk",
+  "assetSize": 24368403,
+  "sha256": "f42dff2a694cff5ca4cd64d17ed5b38fdacbc2946b830ef0cfd0e40dc691ed05",
+  "releaseNotes": "Cherish v1.8.213 (Build 385):\n• In Chats, share a photo for 24 hours with the partner and contacts you choose.\n• Revisit saved memories on their anniversary and export a book of selected photos from Our Dates.\n• Choose your app colors, launcher icon, media quality and notification preview settings.",
+  "releaseDate": "2026-12-11T13:42:29Z"
 }
