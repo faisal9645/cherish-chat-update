@@ -1,10 +1,10 @@
 {
-  "versionCode": 385,
-  "versionName": "1.8.213",
-  "tagName": "v1.8.213-385",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.213-385/app_update_385.apk",
-  "assetSize": 24368403,
-  "sha256": "f42dff2a694cff5ca4cd64d17ed5b38fdacbc2946b830ef0cfd0e40dc691ed05",
-  "releaseNotes": "Cherish v1.8.213 (Build 385):\n• In Chats, share a photo for 24 hours with the partner and contacts you choose.\n• Revisit saved memories on their anniversary and export a book of selected photos from Our Dates.\n• Choose your app colors, launcher icon, media quality and notification preview settings.",
-  "releaseDate": "2026-12-11T13:42:29Z"
+  "versionCode": 386,
+  "versionName": "1.8.214",
+  "tagName": "v1.8.214-386",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.214-386/app_update_386.apk",
+  "assetSize": 24368527,
+  "sha256": "4c380473df3ff867c681288dee6c4dd7b8f0f24a5597be1f9b3cd4e752722e07",
+  "releaseNotes": "Cherish v1.8.214 (Build 386):\n• Restored the Google account sign-in configuration in the release APK.\n• Share 24-hour photo statuses with selected Cherish contacts and revisit saved memories in anniversary books.",
+  "releaseDate": "2026-12-11T17:24:43Z"
 }
