@@ -1,10 +1,10 @@
 {
-  "versionCode": 383,
-  "versionName": "1.8.211",
-  "tagName": "v1.8.211-383",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.211-383/app_update_383.apk",
-  "assetSize": 24201698,
-  "sha256": "968d932b40ef7bf0642319694f75d450baa639696f63281ce889eec99fec17ac",
-  "releaseNotes": "Cherish v1.8.211 (Build 383):\n• Fixed OTA update verification and signed releases consistently for reliable in-app updates\n• Faster contact inbox sync, smoother chat scrolling, and persistent spoiler reveal state\n• Smoother photo markup drawing with proper orientation support and active GPS location lookup",
-  "releaseDate": "2026-12-10T14:15:00Z"
+  "versionCode": 384,
+  "versionName": "1.8.212",
+  "tagName": "v1.8.212-384",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.212-384/app_update_384.apk",
+  "assetSize": 24254709,
+  "sha256": "de4276dfae700f3b428a81fc341dbe7a828d7f3ecc1086c87b257dbc06a4f84b",
+  "releaseNotes": "Cherish v1.8.212 (Build 384):\n• Preview chat colors and wallpapers while customizing a conversation.\n• Added Berry and Crimson launcher icons and new icon designs to match your theme.\n• Removed the floating screenshot shortcut.",
+  "releaseDate": "2026-12-11T07:33:10Z"
 }
