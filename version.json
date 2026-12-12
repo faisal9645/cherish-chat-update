@@ -1,10 +1,10 @@
 {
-  "versionCode": 390,
-  "versionName": "1.8.218",
-  "tagName": "v1.8.218-390",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.218-390/app_update_390.apk",
-  "assetSize": 19469908,
-  "sha256": "a9705864636f348bfd980553b9f8c6686959602d070c8e71616b3209c91f6123",
-  "releaseNotes": "Cherish v1.8.218 (Build 390):\n• Added the new Pink accent theme across Day, Dark, and AMOLED Black modes, plus Theme 3 (Soft 3D Floating Hearts) and crystal-clear HD Theme 2 (Romantic) chat wallpapers that adapt dynamically to every selected app color.\n• Upgraded chat photo cards to taller portrait proportions instead of square, tightened horizontal spacing when Profile Icon on Messages is enabled, moved portrait YouTube Shorts controls cleanly below the video, and prevented Shared Gallery's Move-to-Top button from overlapping the scroll dragger.\n• Simplified Settings and partner profiles by removing Cherish Playground/onboarding overlays and Kiss Partner/Kiss Screen overlays, and expanded 32-language translations across core screens.\n• Hardened E2EE key storage, encrypted checklist/bookmark wire fields, and OTA APK signature verification; fixed widget and app-icon update handling; and improved 120Hz scrolling, battery, and memory efficiency.",
-  "releaseDate": "2026-12-12T17:17:26Z"
+  "versionCode": 391,
+  "versionName": "1.8.219",
+  "tagName": "v1.8.219-391",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.219-391/app_update_391.apk",
+  "assetSize": 19469264,
+  "sha256": "a3ebcedd3a00d5cc2ca3ca46d1cb0826c2fb7b55d6aafa870368bca116aeab86",
+  "releaseNotes": "Cherish v1.8.219 (Build 391):\n• Updated Dark and AMOLED Black modes so every color theme (Pink, Violet, Rose, Ocean, Emerald, Sunset, Berry, Crimson, and custom accents) uses extra-dark rich bubbles, buttons, icons, and containers matching Classic Blue, while keeping crisp white button text and readable accent headings on black.",
+  "releaseDate": "2026-12-12T18:38:02Z"
 }
