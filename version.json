@@ -1,10 +1,10 @@
 {
-  "versionCode": 387,
-  "versionName": "1.8.215",
-  "tagName": "v1.8.215-387",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.215-387/app_update_387.apk",
-  "assetSize": 24958619,
-  "sha256": "41ec2145f77d66c31d5ab608f28159a5d1cf66cbfc9159269b64f22e20a78ccf",
-  "releaseNotes": "Cherish v1.8.215 (Build 387):\n• Added 32-language localization with automatic system language detection, instant in-app language picker, and full RTL layout support.\n• Refreshed normal and 30-day evolving launcher icons to match the signature Cherish Chat-Heart glass design across all color themes.\n• Added Shared Listening across Chat and Shared Gallery, Touch Together glowing heart canvas, and optional Distance Together meter on Both of Us cards (Classic, Aurora, and Keepsake styles).\n• Added Motion Photo playback, personal Call Bookmarks, 11 exclusive romantic sticker packs, visual Chat Wallpaper Style chooser, and Message Grouping toggle.\n• Fixed photo attachment tray Send button visibility across all screen sizes and improved responsive phone/tablet layouts and scrolling performance.",
-  "releaseDate": "2026-12-11T22:33:38Z"
+  "versionCode": 388,
+  "versionName": "1.8.216",
+  "tagName": "v1.8.216-388",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.216-388/app_update_388.apk",
+  "assetSize": 25019251,
+  "sha256": "da1d0b1b736cb82b84ce7aea9362517ba2f690aa6b4886c030df02f3c2bfea2e",
+  "releaseNotes": "Cherish v1.8.216 (Build 388):\n• Added Shared Plans & Countdowns, Our Journey Map (save places visited together), and Our Dreams (shared life goals with progress tracking) on Love & Us.\n• Added in-app Account Deletion, Terms of Use acceptance, Report Message/User, Block & Unlink controls, opt-in call recording consent with a live recording indicator on both screens, and YouTube background pause safety.\n• Updated Cherish Chat to display full chat and Shared Gallery history by default, made the reply preview bar transparent with original composer spacing, and refined date labels, typing icons, and multi-column gallery badges.\n• Fixed partner online/offline status accuracy, plain app icon when 30-day icon growth is off, duplicate font preview and Links tab avatar removal, one-tap Message Grouping toggle, and Android 15+ 16 KB page alignment with Baseline Profiles.",
+  "releaseDate": "2026-12-12T05:43:23Z"
 }
