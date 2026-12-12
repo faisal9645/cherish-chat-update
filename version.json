@@ -1,10 +1,10 @@
 {
-  "versionCode": 388,
-  "versionName": "1.8.216",
-  "tagName": "v1.8.216-388",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.216-388/app_update_388.apk",
-  "assetSize": 25019251,
-  "sha256": "da1d0b1b736cb82b84ce7aea9362517ba2f690aa6b4886c030df02f3c2bfea2e",
-  "releaseNotes": "Cherish v1.8.216 (Build 388):\n• Added Shared Plans & Countdowns, Our Journey Map (save places visited together), and Our Dreams (shared life goals with progress tracking) on Love & Us.\n• Added in-app Account Deletion, Terms of Use acceptance, Report Message/User, Block & Unlink controls, opt-in call recording consent with a live recording indicator on both screens, and YouTube background pause safety.\n• Updated Cherish Chat to display full chat and Shared Gallery history by default, made the reply preview bar transparent with original composer spacing, and refined date labels, typing icons, and multi-column gallery badges.\n• Fixed partner online/offline status accuracy, plain app icon when 30-day icon growth is off, duplicate font preview and Links tab avatar removal, one-tap Message Grouping toggle, and Android 15+ 16 KB page alignment with Baseline Profiles.",
-  "releaseDate": "2026-12-12T05:43:23Z"
+  "versionCode": 389,
+  "versionName": "1.8.217",
+  "tagName": "v1.8.217-389",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.217-389/app_update_389.apk",
+  "assetSize": 19701178,
+  "sha256": "1a28a48b1b92fac942ffd97d9a45a046642a3fc539f0c489cbdbf4045f7c19cd",
+  "releaseNotes": "Cherish v1.8.217 (Build 389):\n• Added v2 account registration (one-time SMS verification) with zero-SMS returning sign-in via Google or Cherish username & secret passphrase, verified recovery email, and one-tap partner disconnect with separate pairing spaces.\n• Added velocity-aware tab paging, predictive-back springs, circular theme-switch reveal, tactile press feedback, rolling counters, and smoother 120Hz media viewer and reaction animations.\n• Improved Classic Blue Day, Dark, and AMOLED Black contrast across all theme presets, plus RTL layout accuracy for spotlight tutorials, swipe-to-reply, and message actions across 32 languages.\n• Unified internal Android package structure to com.cherish.chat while preserving full dynamic shared-data compatibility with Cherish Notes.",
+  "releaseDate": "2026-12-12T12:51:17Z"
 }
