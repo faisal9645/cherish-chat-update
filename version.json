@@ -1,10 +1,10 @@
 {
-  "versionCode": 394,
-  "versionName": "1.8.222",
-  "tagName": "v1.8.222-394",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.222-394/app_update_394.apk",
-  "assetSize": 19837462,
-  "sha256": "cb62ced8602256018eb951723faf3cbfa8814efa2886c5e1fc90e1acad66d299",
-  "releaseNotes": "Cherish v1.8.222 (Build 394):\n• Added Partner Invitations so unpaired users can invite their Cherish Partner with a single-use 24-hour invite code or QR link and an explicit Accept screen before pairing.\n• Added Touch Here in Cherish Partner chat — hold on an empty spot to send a live theme-colored glow that blooms into a heart with a gentle vibration when your partner touches back.\n• Added real local notifications for anniversaries, birthdays, and important dates (7 days before, 1 day before, and on the day at 9:00 AM), customizable in Settings -> Notifications.\n• Pending messages sent while offline now flush immediately when your internet returns or you reopen Cherish, and failed messages show a red \"Not sent, tap to retry\" prompt.\n• Strengthened end-to-end encryption across chats, direct messages, media, call recordings, watch parties, backups, and local caches.\n• App Color and Growth Icon changes now update your home-screen and Recents app icon immediately without closing the app, and scrolling across every screen now glides and stops smoothly without visual hitches.",
-  "releaseDate": "2026-12-13T16:41:41Z"
+  "versionCode": 395,
+  "versionName": "1.8.223",
+  "tagName": "v1.8.223-395",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.223-395/app_update_395.apk",
+  "assetSize": 19690322,
+  "sha256": "3537150757c12f3006d742f3c8d26149af9ca68098fcf1580b257aaffc05cb3c",
+  "releaseNotes": "Cherish v1.8.223 (Build 395):\n• Tightened the space around chat profile photos.\n• Light mode icons use the old dark blue colors.\n• The Good Night wallpaper is black in AMOLED.\n• Going offline clears a live Touch Here glow.\n• Deleting every important date clears the notice that exact alarms are unavailable.\n• An encrypted message stays locked on a phone that does not have its key.",
+  "releaseDate": "2026-12-13T18:51:54Z"
 }
