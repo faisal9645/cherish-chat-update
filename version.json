@@ -1,10 +1,10 @@
 {
-  "versionCode": 395,
-  "versionName": "1.8.223",
-  "tagName": "v1.8.223-395",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.223-395/app_update_395.apk",
-  "assetSize": 19690322,
-  "sha256": "3537150757c12f3006d742f3c8d26149af9ca68098fcf1580b257aaffc05cb3c",
-  "releaseNotes": "Cherish v1.8.223 (Build 395):\n• Tightened the space around chat profile photos.\n• Light mode icons use the old dark blue colors.\n• The Good Night wallpaper is black in AMOLED.\n• Going offline clears a live Touch Here glow.\n• Deleting every important date clears the notice that exact alarms are unavailable.\n• An encrypted message stays locked on a phone that does not have its key.",
-  "releaseDate": "2026-12-13T18:51:54Z"
+  "versionCode": 396,
+  "versionName": "1.8.224",
+  "tagName": "v1.8.224-396",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.224-396/app_update_396.apk",
+  "assetSize": 19691534,
+  "sha256": "fb93b5b35d155e47031cc858214410965b33121d643546dbcd5fc05fd28b160c",
+  "releaseNotes": "Cherish v1.8.224 (Build 396):\n• Heartbeats, accent text and icons keep their selected colors in Light and Dark.\n• Changing the launcher icon updates its artwork while Cherish stays open. Opening it uses one splash screen.\n• Video notes scroll more smoothly and can be retried after a failed download.",
+  "releaseDate": "2026-12-13T19:42:20Z"
 }
