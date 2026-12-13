@@ -1,10 +1,10 @@
 {
-  "versionCode": 392,
-  "versionName": "1.8.220",
-  "tagName": "v1.8.220-392",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.220-392/app_update_392.apk",
-  "assetSize": 19578344,
-  "sha256": "c85a0aff61096b7ae647f2399e54a317aaf63f5a7b86a9baf4ec837b36d5faf2",
-  "releaseNotes": "Cherish v1.8.220 (Build 392):\n• Added 7 growing-love chat themes (First Spark, Sweet Doodles, Warm Glow, Romantic, Bloom, Floating Hearts, and Endless Love) that visually grow from subtle to abundant love and adapt to every app color across Day, Dark, and AMOLED Black modes, plus Weekly Random Theme with automatic Monday rotation and instant shuffle.\n• Fixed horizontal dragging on Theme, App Color, Bubble Style, and Font Style pickers in Settings -> Appearance so all options scroll smoothly to the right edge.\n• Added Request Location On for Distance Together on Love & Us and in Chat location sharing, allowing you to nudge your partner to enable location sharing or jump straight to Android Location Settings when device GPS is off.\n• Cherish Together Day now automatically starts from the first day you created your Cherish account whenever no custom anniversary date is set, showing \"First day together\" on day one, with full 32-language translations.",
-  "releaseDate": "2026-12-13T08:23:27Z"
+  "versionCode": 393,
+  "versionName": "1.8.221",
+  "tagName": "v1.8.221-393",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.221-393/app_update_393.apk",
+  "assetSize": 19546396,
+  "sha256": "e488bf1c1d5545dd3ec49d5184338259e29ffdb6578dd541e5fb81d73bb3fcb2",
+  "releaseNotes": "Cherish v1.8.221 (Build 393):\n• Fixed unexpected app closes and improved stability across chat, media viewing, widgets, navigation, and app lock.\n• Made chat scrolling faster and smoother at high refresh rates and reduced how often \"Loading newer messages…\" appears while browsing chat history.\n• Changing App Color or Growth Icon now updates your home-screen app icon immediately without reverting to a previously selected color, and restored the classic bright blue gradient for the Blue app icon.\n• Removed Sign-In with Passphrase for a cleaner login experience — existing users can sign in with Google or Existing Couple Room login, while new accounts verify once with SMS OTP and link Google Sign-In.",
+  "releaseDate": "2026-12-13T13:06:23Z"
 }
