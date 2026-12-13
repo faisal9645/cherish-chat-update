@@ -1,10 +1,10 @@
 {
-  "versionCode": 396,
-  "versionName": "1.8.224",
-  "tagName": "v1.8.224-396",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.224-396/app_update_396.apk",
-  "assetSize": 19691534,
-  "sha256": "fb93b5b35d155e47031cc858214410965b33121d643546dbcd5fc05fd28b160c",
-  "releaseNotes": "Cherish v1.8.224 (Build 396):\n• Heartbeats, accent text and icons keep their selected colors in Light and Dark.\n• Changing the launcher icon updates its artwork while Cherish stays open. Opening it uses one splash screen.\n• Video notes scroll more smoothly and can be retried after a failed download.",
-  "releaseDate": "2026-12-13T19:42:20Z"
+  "versionCode": 397,
+  "versionName": "1.8.225",
+  "tagName": "v1.8.225-397",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.225-397/app_update_397.apk",
+  "assetSize": 19760942,
+  "sha256": "2b25029f504586596c7c55f5e49c313e09038895d1949de8f362435e8c968084",
+  "releaseNotes": "Cherish v1.8.225 (Build 397):\n• Added named shared albums made from photos already in your chat.\n• Chat profile icons sit on the screen edges, with space before the message card.\n• Good Night can fill the screen with stars, and it has an on/off switch.\n• Weekly themes now follow Monday-first order.\n• Shared Gallery no longer shows Cherish Partner or media names.\n• The dark-mode heartbeat uses the old dark colors with a white border.",
+  "releaseDate": "2026-12-13T21:54:06Z"
 }
