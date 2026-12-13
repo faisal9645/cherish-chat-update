@@ -1,10 +1,10 @@
 {
-  "versionCode": 391,
-  "versionName": "1.8.219",
-  "tagName": "v1.8.219-391",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.219-391/app_update_391.apk",
-  "assetSize": 19469264,
-  "sha256": "a3ebcedd3a00d5cc2ca3ca46d1cb0826c2fb7b55d6aafa870368bca116aeab86",
-  "releaseNotes": "Cherish v1.8.219 (Build 391):\n• Updated Dark and AMOLED Black modes so every color theme (Pink, Violet, Rose, Ocean, Emerald, Sunset, Berry, Crimson, and custom accents) uses extra-dark rich bubbles, buttons, icons, and containers matching Classic Blue, while keeping crisp white button text and readable accent headings on black.",
-  "releaseDate": "2026-12-12T18:38:02Z"
+  "versionCode": 392,
+  "versionName": "1.8.220",
+  "tagName": "v1.8.220-392",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.220-392/app_update_392.apk",
+  "assetSize": 19578344,
+  "sha256": "c85a0aff61096b7ae647f2399e54a317aaf63f5a7b86a9baf4ec837b36d5faf2",
+  "releaseNotes": "Cherish v1.8.220 (Build 392):\n• Added 7 growing-love chat themes (First Spark, Sweet Doodles, Warm Glow, Romantic, Bloom, Floating Hearts, and Endless Love) that visually grow from subtle to abundant love and adapt to every app color across Day, Dark, and AMOLED Black modes, plus Weekly Random Theme with automatic Monday rotation and instant shuffle.\n• Fixed horizontal dragging on Theme, App Color, Bubble Style, and Font Style pickers in Settings -> Appearance so all options scroll smoothly to the right edge.\n• Added Request Location On for Distance Together on Love & Us and in Chat location sharing, allowing you to nudge your partner to enable location sharing or jump straight to Android Location Settings when device GPS is off.\n• Cherish Together Day now automatically starts from the first day you created your Cherish account whenever no custom anniversary date is set, showing \"First day together\" on day one, with full 32-language translations.",
+  "releaseDate": "2026-12-13T08:23:27Z"
 }
