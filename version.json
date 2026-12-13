@@ -1,10 +1,10 @@
 {
-  "versionCode": 393,
-  "versionName": "1.8.221",
-  "tagName": "v1.8.221-393",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.221-393/app_update_393.apk",
-  "assetSize": 19546396,
-  "sha256": "e488bf1c1d5545dd3ec49d5184338259e29ffdb6578dd541e5fb81d73bb3fcb2",
-  "releaseNotes": "Cherish v1.8.221 (Build 393):\n• Fixed unexpected app closes and improved stability across chat, media viewing, widgets, navigation, and app lock.\n• Made chat scrolling faster and smoother at high refresh rates and reduced how often \"Loading newer messages…\" appears while browsing chat history.\n• Changing App Color or Growth Icon now updates your home-screen app icon immediately without reverting to a previously selected color, and restored the classic bright blue gradient for the Blue app icon.\n• Removed Sign-In with Passphrase for a cleaner login experience — existing users can sign in with Google or Existing Couple Room login, while new accounts verify once with SMS OTP and link Google Sign-In.",
-  "releaseDate": "2026-12-13T13:06:23Z"
+  "versionCode": 394,
+  "versionName": "1.8.222",
+  "tagName": "v1.8.222-394",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.222-394/app_update_394.apk",
+  "assetSize": 19837462,
+  "sha256": "cb62ced8602256018eb951723faf3cbfa8814efa2886c5e1fc90e1acad66d299",
+  "releaseNotes": "Cherish v1.8.222 (Build 394):\n• Added Partner Invitations so unpaired users can invite their Cherish Partner with a single-use 24-hour invite code or QR link and an explicit Accept screen before pairing.\n• Added Touch Here in Cherish Partner chat — hold on an empty spot to send a live theme-colored glow that blooms into a heart with a gentle vibration when your partner touches back.\n• Added real local notifications for anniversaries, birthdays, and important dates (7 days before, 1 day before, and on the day at 9:00 AM), customizable in Settings -> Notifications.\n• Pending messages sent while offline now flush immediately when your internet returns or you reopen Cherish, and failed messages show a red \"Not sent, tap to retry\" prompt.\n• Strengthened end-to-end encryption across chats, direct messages, media, call recordings, watch parties, backups, and local caches.\n• App Color and Growth Icon changes now update your home-screen and Recents app icon immediately without closing the app, and scrolling across every screen now glides and stops smoothly without visual hitches.",
+  "releaseDate": "2026-12-13T16:41:41Z"
 }
