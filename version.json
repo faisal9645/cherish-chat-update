@@ -1,10 +1,10 @@
 {
-  "versionCode": 397,
-  "versionName": "1.8.225",
-  "tagName": "v1.8.225-397",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.225-397/app_update_397.apk",
-  "assetSize": 19760942,
-  "sha256": "2b25029f504586596c7c55f5e49c313e09038895d1949de8f362435e8c968084",
-  "releaseNotes": "Cherish v1.8.225 (Build 397):\n• Added named shared albums made from photos already in your chat.\n• Chat profile icons sit on the screen edges, with space before the message card.\n• Good Night can fill the screen with stars, and it has an on/off switch.\n• Weekly themes now follow Monday-first order.\n• Shared Gallery no longer shows Cherish Partner or media names.\n• The dark-mode heartbeat uses the old dark colors with a white border.",
-  "releaseDate": "2026-12-13T21:54:06Z"
+  "versionCode": 398,
+  "versionName": "1.8.226",
+  "tagName": "v1.8.226-398",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.226-398/app_update_398.apk",
+  "assetSize": 19901998,
+  "sha256": "705358c15fee96aaee411eac7b005ae72a2a0034f33efb05b3aaebe0df3f6bb7",
+  "releaseNotes": "Cherish v1.8.226 (Build 398):\n• Search redesigned Settings and add a home screen widget for Chats, Shared Gallery and Love & Us.\n• Preview incoming shares, choose the recipient and add a caption before sending.\n• Use Smart Outbox to retry or cancel pending messages. Turn on Undo Send for a five-second window to take a message back.\n• Leave a voice message after a missed call or add a voice memory to a photo.\n• Try Date Night, Draw Together, Guess My Answer and Reached Home Safely. Play a shared album together with Relive Together.\n• Improved scrolling in Shared Gallery and responsiveness when searching chats and recording voice notes.",
+  "releaseDate": "2026-12-14T05:28:47Z"
 }
