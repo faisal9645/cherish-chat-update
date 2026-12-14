@@ -1,10 +1,10 @@
 {
-  "versionCode": 399,
-  "versionName": "1.8.227",
-  "tagName": "v1.8.227-399",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.227-399/app_update_399.apk",
-  "assetSize": 19911561,
-  "sha256": "4723911487ebc3751d2d0a591b1caeeb5a2f98d7974689880340c322802d1155",
-  "releaseNotes": "Cherish v1.8.227 (Build 399):\n• Blue now matches the original Cherish icon. Choose Navy Blue in Settings under Appearance & Chats to keep the previous deep blue.\n• Navy Blue includes a matching home screen icon at every growth stage.\n• Day mode keeps your chosen app colors and light message controls even when your phone uses a dark theme.",
-  "releaseDate": "2026-12-14T06:42:44Z"
+  "versionCode": 400,
+  "versionName": "1.8.228",
+  "tagName": "v1.8.228-400",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.228-400/app_update_400.apk",
+  "assetSize": 19911637,
+  "sha256": "9abfdf539ac57b0b3c91f41afdeb92e05a1bba3c3086fee31b995cc93f73273f",
+  "releaseNotes": "Cherish v1.8.228 (Build 400):\n• Blue in Day mode now uses the Cherish Notes sapphire gradient, white backgrounds and softer borders.\n• Settings and chat menu icons, read receipts and voice note indicators now follow your chosen color in Day mode.",
+  "releaseDate": "2026-12-14T08:43:38Z"
 }
