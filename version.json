@@ -1,10 +1,10 @@
 {
-  "versionCode": 408,
-  "versionName": "1.8.236",
-  "tagName": "v1.8.236-408",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.236-408/app_update_408.apk",
-  "assetSize": 19947239,
-  "sha256": "ee97df88864dc59d8e2ee4e4caa016f5f984576471aa610b188b164620fd15c1",
-  "releaseNotes": "Cherish v1.8.236 (Build 408):\n• Sent messages share a top-to-bottom gradient across the chat. Your horizontal gradient choice is preserved.\n• Extra Dark keeps the Blue theme background black and gently dims the blue accents.\n• Good Night shows stars on a black background without the glow at the bottom.\n• Cherish icons follow your chosen app color in more places, including Recent apps and the share menu.\n• Settings slides in from the correct side when you swipe from chat.",
-  "releaseDate": "2026-12-14T18:05:31Z"
+  "versionCode": 409,
+  "versionName": "1.8.237",
+  "tagName": "v1.8.237-409",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.237-409/app_update_409.apk",
+  "assetSize": 20007903,
+  "sha256": "7317bf1f3946a65fdb1ebaf12448c232f44f0c4262e7f9b398f6cfd810750684",
+  "releaseNotes": "Cherish v1.8.237 (Build 409):\n• The app is now named Cherish Chat. The growing heart follows your own profile and keeps your chosen app color.\n• Shared Gallery reduces loading while you scroll through photos, links, Shorts and other media.\n• Watch Together tracks playback and seeks more accurately for YouTube videos and Shorts.\n• Full-view controls sit below YouTube’s icons, hide when idle and return on touch. The extra Theater button is gone.\n• Undo Send holds new messages and attachments for five seconds when enabled. Turn it off to send immediately.\n• Launch opens with a gentle heart animation. Cherish verifies icon changes and retries incomplete switches.\n• Time Together now sits below Envelopes in Love & Us. The Romantic font was removed.",
+  "releaseDate": "2026-12-14T19:11:54Z"
 }
