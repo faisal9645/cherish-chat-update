@@ -1,10 +1,10 @@
 {
-  "versionCode": 398,
-  "versionName": "1.8.226",
-  "tagName": "v1.8.226-398",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.226-398/app_update_398.apk",
-  "assetSize": 19901998,
-  "sha256": "705358c15fee96aaee411eac7b005ae72a2a0034f33efb05b3aaebe0df3f6bb7",
-  "releaseNotes": "Cherish v1.8.226 (Build 398):\n• Search redesigned Settings and add a home screen widget for Chats, Shared Gallery and Love & Us.\n• Preview incoming shares, choose the recipient and add a caption before sending.\n• Use Smart Outbox to retry or cancel pending messages. Turn on Undo Send for a five-second window to take a message back.\n• Leave a voice message after a missed call or add a voice memory to a photo.\n• Try Date Night, Draw Together, Guess My Answer and Reached Home Safely. Play a shared album together with Relive Together.\n• Improved scrolling in Shared Gallery and responsiveness when searching chats and recording voice notes.",
-  "releaseDate": "2026-12-14T05:28:47Z"
+  "versionCode": 399,
+  "versionName": "1.8.227",
+  "tagName": "v1.8.227-399",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.227-399/app_update_399.apk",
+  "assetSize": 19911561,
+  "sha256": "4723911487ebc3751d2d0a591b1caeeb5a2f98d7974689880340c322802d1155",
+  "releaseNotes": "Cherish v1.8.227 (Build 399):\n• Blue now matches the original Cherish icon. Choose Navy Blue in Settings under Appearance & Chats to keep the previous deep blue.\n• Navy Blue includes a matching home screen icon at every growth stage.\n• Day mode keeps your chosen app colors and light message controls even when your phone uses a dark theme.",
+  "releaseDate": "2026-12-14T06:42:44Z"
 }
