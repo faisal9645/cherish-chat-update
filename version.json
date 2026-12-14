@@ -1,10 +1,10 @@
 {
-  "versionCode": 402,
-  "versionName": "1.8.230",
-  "tagName": "v1.8.230-402",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.230-402/app_update_402.apk",
-  "assetSize": 19910029,
-  "sha256": "50aca919c1defb7f9a6224c916b382693b7a583a5a1f3bc3e4d232c979df75a6",
-  "releaseNotes": "Cherish v1.8.230 (Build 402):\n• Restored the patterned profile card, grouped panels and tinted icons in Settings.\n• Profile photos beside messages now have a little space from both screen edges.\n• Touch Together uses the original bright blue when you choose Blue. Your partner keeps their chosen color.",
-  "releaseDate": "2026-12-14T09:42:19Z"
+  "versionCode": 403,
+  "versionName": "1.8.231",
+  "tagName": "v1.8.231-403",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.231-403/app_update_403.apk",
+  "assetSize": 19910537,
+  "sha256": "10f90696d67c9885a408664f2a3cb113ba4a56c5e8f58fb87624eecf674410bc",
+  "releaseNotes": "Cherish v1.8.231 (Build 403):\n• In the Blue theme, the heartbeat button and Touch Together screen now match Cherish Notes in Day and Dark modes.\n• Settings icons now use one consistent blue, even when a switch is off.",
+  "releaseDate": "2026-12-14T10:26:56Z"
 }
