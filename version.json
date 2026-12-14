@@ -1,10 +1,10 @@
 {
-  "versionCode": 407,
-  "versionName": "1.8.235",
-  "tagName": "v1.8.235-407",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.235-407/app_update_407.apk",
-  "assetSize": 19942993,
-  "sha256": "9eca2fd0f30367413bd8c893d550a2bc4c7d4bf691cd8a6ce6335e529f81681a",
-  "releaseNotes": "Cherish v1.8.235 (Build 407):\n• Sent message times stay readable in dark mode.\n• Profile icons sit closer to message cards.\n• Choosing a color no longer flashes a faint box on the circle.\n• Extra Dark stays on until it is turned off.\n• The chat stays steady when overlays close.\n• Message cards can use a theme gradient from top to bottom or left to right. Left to right mirrors in right-to-left languages.",
-  "releaseDate": "2026-12-14T17:29:17Z"
+  "versionCode": 408,
+  "versionName": "1.8.236",
+  "tagName": "v1.8.236-408",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.236-408/app_update_408.apk",
+  "assetSize": 19947239,
+  "sha256": "ee97df88864dc59d8e2ee4e4caa016f5f984576471aa610b188b164620fd15c1",
+  "releaseNotes": "Cherish v1.8.236 (Build 408):\n• Sent messages share a top-to-bottom gradient across the chat. Your horizontal gradient choice is preserved.\n• Extra Dark keeps the Blue theme background black and gently dims the blue accents.\n• Good Night shows stars on a black background without the glow at the bottom.\n• Cherish icons follow your chosen app color in more places, including Recent apps and the share menu.\n• Settings slides in from the correct side when you swipe from chat.",
+  "releaseDate": "2026-12-14T18:05:31Z"
 }
