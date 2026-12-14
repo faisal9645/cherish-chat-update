@@ -1,10 +1,10 @@
 {
-  "versionCode": 406,
-  "versionName": "1.8.234",
-  "tagName": "v1.8.234-406",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.234-406/app_update_406.apk",
-  "assetSize": 19930073,
-  "sha256": "b975745806a8d4e65881f86d3ab28563e5625a8adf7399d7bce57d082f3d858c",
-  "releaseNotes": "Cherish v1.8.234 (Build 406):\n• Message times follow the theme you choose in dark mode.\n• Swipe right to open Love & Us and swipe left to open Settings. Back returns to chat home.\n• Dark mode uses day-mode colors, Blue screens are black, and Extra Dark is a switch that appears only in dark mode.\n• The hug hand is fixed.\n• Hold empty chat space to start the partner glow.",
-  "releaseDate": "2026-12-14T15:50:29Z"
+  "versionCode": 407,
+  "versionName": "1.8.235",
+  "tagName": "v1.8.235-407",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.235-407/app_update_407.apk",
+  "assetSize": 19942993,
+  "sha256": "9eca2fd0f30367413bd8c893d550a2bc4c7d4bf691cd8a6ce6335e529f81681a",
+  "releaseNotes": "Cherish v1.8.235 (Build 407):\n• Sent message times stay readable in dark mode.\n• Profile icons sit closer to message cards.\n• Choosing a color no longer flashes a faint box on the circle.\n• Extra Dark stays on until it is turned off.\n• The chat stays steady when overlays close.\n• Message cards can use a theme gradient from top to bottom or left to right. Left to right mirrors in right-to-left languages.",
+  "releaseDate": "2026-12-14T17:29:17Z"
 }
