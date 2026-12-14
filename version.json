@@ -1,10 +1,10 @@
 {
-  "versionCode": 403,
-  "versionName": "1.8.231",
-  "tagName": "v1.8.231-403",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.231-403/app_update_403.apk",
-  "assetSize": 19910537,
-  "sha256": "10f90696d67c9885a408664f2a3cb113ba4a56c5e8f58fb87624eecf674410bc",
-  "releaseNotes": "Cherish v1.8.231 (Build 403):\n• In the Blue theme, the heartbeat button and Touch Together screen now match Cherish Notes in Day and Dark modes.\n• Settings icons now use one consistent blue, even when a switch is off.",
-  "releaseDate": "2026-12-14T10:26:56Z"
+  "versionCode": 404,
+  "versionName": "1.8.232",
+  "tagName": "v1.8.232-404",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.232-404/app_update_404.apk",
+  "assetSize": 19918645,
+  "sha256": "8889f8c0c765be418bea2859ff199dfbfa5973e231c8e7dd3c536760c81ca48c",
+  "releaseNotes": "Cherish v1.8.232 (Build 404):\n• The launch logo now appears once when opening Cherish.\n• Scrolling is smoother in chat, Shared Gallery and long Settings pages.\n• Tab swipes, back gestures and bottom sheets follow your touch more closely and respect Android's reduced motion setting.\n• Hands stay apart during regular hugs and deep squeezes.",
+  "releaseDate": "2026-12-14T12:31:31Z"
 }
