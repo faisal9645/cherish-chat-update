@@ -1,10 +1,10 @@
 {
-  "versionCode": 409,
-  "versionName": "1.8.237",
-  "tagName": "v1.8.237-409",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.237-409/app_update_409.apk",
-  "assetSize": 20007903,
-  "sha256": "7317bf1f3946a65fdb1ebaf12448c232f44f0c4262e7f9b398f6cfd810750684",
-  "releaseNotes": "Cherish v1.8.237 (Build 409):\n• The app is now named Cherish Chat. The growing heart follows your own profile and keeps your chosen app color.\n• Shared Gallery reduces loading while you scroll through photos, links, Shorts and other media.\n• Watch Together tracks playback and seeks more accurately for YouTube videos and Shorts.\n• Full-view controls sit below YouTube’s icons, hide when idle and return on touch. The extra Theater button is gone.\n• Undo Send holds new messages and attachments for five seconds when enabled. Turn it off to send immediately.\n• Launch opens with a gentle heart animation. Cherish verifies icon changes and retries incomplete switches.\n• Time Together now sits below Envelopes in Love & Us. The Romantic font was removed.",
-  "releaseDate": "2026-12-14T19:11:54Z"
+  "versionCode": 410,
+  "versionName": "1.8.238",
+  "tagName": "v1.8.238-410",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.238-410/app_update_410.apk",
+  "assetSize": 20148990,
+  "sha256": "3338872b7edffc534b831fa863ad8d98ea2511f08bc16341602f6e1fe6e646cd",
+  "releaseNotes": "Cherish v1.8.238 (Build 410):\n• Added the Lime app color, retired Rose in favor of Pink, and unified all launcher icons to a clean flat gradient without glass sheen.\n• Added the handwritten Notes chat font and three new Both of Us card styles: Celestial, Postcard, and Locket.\n• Unified Settings icon colors to follow your chosen theme accent across every app color and mode.\n• Improved Shared Gallery scrolling across photos, video thumbnails, and YouTube links, and tightened chat profile icon edge spacing.\n• Smoothed big-emoji ending animations, improved Watch Together repeat voice clip playback, and scoped Our Month stories to the rolling last 12 months.",
+  "releaseDate": "2026-12-15T04:49:56Z"
 }
