@@ -1,10 +1,10 @@
 {
-  "versionCode": 412,
-  "versionName": "1.8.240",
-  "tagName": "v1.8.240-412",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.240-412/app_update_412.apk",
-  "assetSize": 20169418,
-  "sha256": "571804a35d6f1fee02eb7594112fb778b85d1690a6f7609e723dba89e089bbfd",
-  "releaseNotes": "CherishChat v1.8.240 (Build 412):\n• Open your existing partner chat with linked Google sign-in or your couple secret code.\n• Messages written offline wait for your connection and send in order when you reconnect.\n• Online and last seen now reflect your partner’s latest activity more reliably.",
-  "releaseDate": "2026-12-15T12:05:51Z"
+  "versionCode": 413,
+  "versionName": "1.8.241",
+  "tagName": "v1.8.241-413",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.241-413/app_update_413.apk",
+  "assetSize": 20174714,
+  "sha256": "501e388df2ccc8f3edf22d677a2d458dde98ab64052b44ee81f64e360117d1ef",
+  "releaseNotes": "CherishChat v1.8.241 (Build 413):\n• Sped up chat and Shared Gallery loading for smoother browsing.\n• Matched tab headers with the selected app icon and color theme.\n• Hardened backend Cloud Functions scaling and Firebase deployment reliability.",
+  "releaseDate": "2026-12-15T13:47:01Z"
 }
