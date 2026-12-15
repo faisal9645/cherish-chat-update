@@ -1,10 +1,10 @@
 {
-  "versionCode": 415,
-  "versionName": "1.8.243",
-  "tagName": "v1.8.243-415",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.243-415/app_update_415.apk",
-  "assetSize": 20293682,
-  "sha256": "13b09ccf2b5496c5867507b23796424b18dca33550f0d0350c619c05f96f3f41",
-  "releaseNotes": "CherishChat v1.8.243 (Build 415):\n• Choose Hearts in Both of Us for two heart-shaped portraits. All six earlier styles are still available.\n• See how many people liked your profile note and spot the headset badge on your own photo.\n• Copy or share your app color code, or enter a code to preview and apply it.\n• Good Night now shows a gradient sky and a Moon that follows the real lunar cycle.\n• Find Close and Sync at the bottom of YouTube Shorts.\n• Browse Shared Gallery with album covers, clearer filters and easier access to zoom and audio controls.",
-  "releaseDate": "2026-12-15T21:06:04Z"
+  "versionCode": 416,
+  "versionName": "1.8.244",
+  "tagName": "v1.8.244-416",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.244-416/app_update_416.apk",
+  "assetSize": 20809030,
+  "sha256": "c076035c48be65c9bb065ca3ee367cc44133c87ee0c5bdfc8d23cc397aad2ff3",
+  "releaseNotes": "CherishChat v1.8.244 (Build 416):\n• Jump to missed messages, photos and voice notes with Catch Me Up.\n• Switch between Photo and Video inside the camera before sending.\n• Add two memories to one photo and try the Archway and Filmstrip cards.\n• Enjoy faster gallery browsing, improved sign-in and password-protected backup exports.",
+  "releaseDate": "2026-12-15T23:26:15Z"
 }
