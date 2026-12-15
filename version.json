@@ -1,10 +1,10 @@
 {
-  "versionCode": 410,
-  "versionName": "1.8.238",
-  "tagName": "v1.8.238-410",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.238-410/app_update_410.apk",
-  "assetSize": 20148990,
-  "sha256": "3338872b7edffc534b831fa863ad8d98ea2511f08bc16341602f6e1fe6e646cd",
-  "releaseNotes": "Cherish v1.8.238 (Build 410):\n• Added the Lime app color, retired Rose in favor of Pink, and unified all launcher icons to a clean flat gradient without glass sheen.\n• Added the handwritten Notes chat font and three new Both of Us card styles: Celestial, Postcard, and Locket.\n• Unified Settings icon colors to follow your chosen theme accent across every app color and mode.\n• Improved Shared Gallery scrolling across photos, video thumbnails, and YouTube links, and tightened chat profile icon edge spacing.\n• Smoothed big-emoji ending animations, improved Watch Together repeat voice clip playback, and scoped Our Month stories to the rolling last 12 months.",
-  "releaseDate": "2026-12-15T04:49:56Z"
+  "versionCode": 411,
+  "versionName": "1.8.239",
+  "tagName": "v1.8.239-411",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.239-411/app_update_411.apk",
+  "assetSize": 20165946,
+  "sha256": "3f9e35e53177ee4df2e75f3263b42e45e45b9824f59d9d118c4ebadca971c681",
+  "releaseNotes": "CherishChat v1.8.239 (Build 411):\n• Choose a song on your phone for Shared Gallery. Music starts off and can play through headphones only or the normal media output.\n• Voice and circle video recordings have distinct start and finish sounds, with softer feedback for everyday actions.\n• The Chats tab brings your partner and recent message to the top, with easier access to calls, photo status and viewer search.\n• The app name now appears as CherishChat.\n• Chat gradients now default to Left to Right. Saved direction choices are kept.\n• Existing linked accounts can open the saved partner chat from the chat list or a notification while contacts refresh.\n• Everything mode shows recent saved chats while older messages sync.\n• Large shared galleries use less memory when scrolling through photos, links and video previews.\n• Cherish retries the selected icon color on Vivo phones to help the launcher refresh.",
+  "releaseDate": "2026-12-15T11:08:24Z"
 }
