@@ -1,10 +1,10 @@
 {
-  "versionCode": 411,
-  "versionName": "1.8.239",
-  "tagName": "v1.8.239-411",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.239-411/app_update_411.apk",
-  "assetSize": 20165946,
-  "sha256": "3f9e35e53177ee4df2e75f3263b42e45e45b9824f59d9d118c4ebadca971c681",
-  "releaseNotes": "CherishChat v1.8.239 (Build 411):\n• Choose a song on your phone for Shared Gallery. Music starts off and can play through headphones only or the normal media output.\n• Voice and circle video recordings have distinct start and finish sounds, with softer feedback for everyday actions.\n• The Chats tab brings your partner and recent message to the top, with easier access to calls, photo status and viewer search.\n• The app name now appears as CherishChat.\n• Chat gradients now default to Left to Right. Saved direction choices are kept.\n• Existing linked accounts can open the saved partner chat from the chat list or a notification while contacts refresh.\n• Everything mode shows recent saved chats while older messages sync.\n• Large shared galleries use less memory when scrolling through photos, links and video previews.\n• Cherish retries the selected icon color on Vivo phones to help the launcher refresh.",
-  "releaseDate": "2026-12-15T11:08:24Z"
+  "versionCode": 412,
+  "versionName": "1.8.240",
+  "tagName": "v1.8.240-412",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.240-412/app_update_412.apk",
+  "assetSize": 20169418,
+  "sha256": "571804a35d6f1fee02eb7594112fb778b85d1690a6f7609e723dba89e089bbfd",
+  "releaseNotes": "CherishChat v1.8.240 (Build 412):\n• Open your existing partner chat with linked Google sign-in or your couple secret code.\n• Messages written offline wait for your connection and send in order when you reconnect.\n• Online and last seen now reflect your partner’s latest activity more reliably.",
+  "releaseDate": "2026-12-15T12:05:51Z"
 }
