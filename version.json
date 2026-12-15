@@ -1,10 +1,10 @@
 {
-  "versionCode": 413,
-  "versionName": "1.8.241",
-  "tagName": "v1.8.241-413",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.241-413/app_update_413.apk",
-  "assetSize": 20174714,
-  "sha256": "501e388df2ccc8f3edf22d677a2d458dde98ab64052b44ee81f64e360117d1ef",
-  "releaseNotes": "CherishChat v1.8.241 (Build 413):\n• Sped up chat and Shared Gallery loading for smoother browsing.\n• Matched tab headers with the selected app icon and color theme.\n• Hardened backend Cloud Functions scaling and Firebase deployment reliability.",
-  "releaseDate": "2026-12-15T13:47:01Z"
+  "versionCode": 414,
+  "versionName": "1.8.242",
+  "tagName": "v1.8.242-414",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.242-414/app_update_414.apk",
+  "assetSize": 20183250,
+  "sha256": "543ff77ddcad3abe6e4ad9d179af5eca589fa275a116765f3357bd3025a03f94",
+  "releaseNotes": "CherishChat v1.8.242 (Build 414):\n• Long chats load older messages faster, and searching saved messages uses less memory.\n• Opening photos and selecting multiple items in Shared Gallery is smoother. Drag across photos to select or deselect them.\n• Shared albums and monthly recaps take less time to prepare.",
+  "releaseDate": "2026-12-15T17:57:22Z"
 }
