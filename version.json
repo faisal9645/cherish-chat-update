@@ -1,10 +1,10 @@
 {
-  "versionCode": 414,
-  "versionName": "1.8.242",
-  "tagName": "v1.8.242-414",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.242-414/app_update_414.apk",
-  "assetSize": 20183250,
-  "sha256": "543ff77ddcad3abe6e4ad9d179af5eca589fa275a116765f3357bd3025a03f94",
-  "releaseNotes": "CherishChat v1.8.242 (Build 414):\n• Long chats load older messages faster, and searching saved messages uses less memory.\n• Opening photos and selecting multiple items in Shared Gallery is smoother. Drag across photos to select or deselect them.\n• Shared albums and monthly recaps take less time to prepare.",
-  "releaseDate": "2026-12-15T17:57:22Z"
+  "versionCode": 415,
+  "versionName": "1.8.243",
+  "tagName": "v1.8.243-415",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.243-415/app_update_415.apk",
+  "assetSize": 20293682,
+  "sha256": "13b09ccf2b5496c5867507b23796424b18dca33550f0d0350c619c05f96f3f41",
+  "releaseNotes": "CherishChat v1.8.243 (Build 415):\n• Choose Hearts in Both of Us for two heart-shaped portraits. All six earlier styles are still available.\n• See how many people liked your profile note and spot the headset badge on your own photo.\n• Copy or share your app color code, or enter a code to preview and apply it.\n• Good Night now shows a gradient sky and a Moon that follows the real lunar cycle.\n• Find Close and Sync at the bottom of YouTube Shorts.\n• Browse Shared Gallery with album covers, clearer filters and easier access to zoom and audio controls.",
+  "releaseDate": "2026-12-15T21:06:04Z"
 }
