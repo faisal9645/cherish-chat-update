@@ -1,10 +1,10 @@
 {
-  "versionCode": 418,
-  "versionName": "1.8.246",
-  "tagName": "v1.8.246-418",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.246-418/app_update_418.apk",
-  "assetSize": 30602929,
-  "sha256": "6c8cc0d4b1bb535acb8f0de88db52d70f18e993144193a5baf16c25a97b22201",
-  "releaseNotes": "CherishChat v1.8.246 (Build 418):\n• Tap partner name in chat or visit Settings > Account to open About Us and share hobbies, work, passion, favorite things and daily actions.\n• Added WhatsApp-style chat card themes, custom PhotoMoji stickers & reactions, QR safety number scanning, and custom camera photo/video framing.\n• Upgraded call & incoming answer screens, Do Not Disturb during Check-After, sound palettes, media auto-download controls, search navigation, and smoother animations.",
-  "releaseDate": "2026-12-16T14:23:58Z"
+  "versionCode": 419,
+  "versionName": "1.8.247",
+  "tagName": "v1.8.247-419",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.247-419/app_update_419.apk",
+  "assetSize": 30698056,
+  "sha256": "6bdb643fac3267bab95c4b1378949016538fefd6868ec131c532b9240e8dfe54",
+  "releaseNotes": "CherishChat v1.8.247\n• Pick separate Day and Dark colors on this phone, including Black, with matching app icons.\n• Choose a bubble tail, use the wider reply preview, and swipe between sticker packs.\n• Turn on the chat time zone bar in settings and see your daily CherishChat streak in Love & Us.\n• Export eligible local messages to a plain text file, including from the Starred view.\n• Improved dark edges, starred messages, and emoji tab motion.",
+  "releaseDate": "2026-12-16T15:59:09Z"
 }
