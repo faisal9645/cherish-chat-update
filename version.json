@@ -1,10 +1,10 @@
 {
-  "versionCode": 416,
-  "versionName": "1.8.244",
-  "tagName": "v1.8.244-416",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.244-416/app_update_416.apk",
-  "assetSize": 20809030,
-  "sha256": "c076035c48be65c9bb065ca3ee367cc44133c87ee0c5bdfc8d23cc397aad2ff3",
-  "releaseNotes": "CherishChat v1.8.244 (Build 416):\n• Jump to missed messages, photos and voice notes with Catch Me Up.\n• Switch between Photo and Video inside the camera before sending.\n• Add two memories to one photo and try the Archway and Filmstrip cards.\n• Enjoy faster gallery browsing, improved sign-in and password-protected backup exports.",
-  "releaseDate": "2026-12-15T23:26:15Z"
+  "versionCode": 417,
+  "versionName": "1.8.245",
+  "tagName": "v1.8.245-417",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.245-417/app_update_417.apk",
+  "assetSize": 20964990,
+  "sha256": "15a741e118c930663e831adaa0246b843338b261011a6e8f249f1b189db8b509",
+  "releaseNotes": "CherishChat v1.8.245 (Build 417):\n• Switch between Partner and Showcase views in Chats, with live couple rings and viewer-safe Couple Cards.\n• Add 2-choice Ask Our Circle polls and preset cheers on Photo Status and Our Story.\n• Decide plans together with the animated Spin the Night wheel in Together.\n• Share Dream, Journey Map and Our Month milestone snapshot posters, lock future Open When letters with photos, and show your latest Draw Together doodle on the home widget.",
+  "releaseDate": "2026-12-16T08:48:35Z"
 }
