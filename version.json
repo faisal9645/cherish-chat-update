@@ -1,10 +1,10 @@
 {
-  "versionCode": 421,
-  "versionName": "1.8.249",
-  "tagName": "v1.8.249-421",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.249-421/app_update_421.apk",
-  "assetSize": 30653900,
-  "sha256": "2df641c97b2d61b57e90ba440c57c990b5757225d33af6cd990c8b84e0864c0b",
-  "releaseNotes": "CherishChat v1.8.249\n• Restored chat row margins, Partner mode spacing, and matching appearance previews.\n• Smoother chat scrolling, voice playback, and lighter background work across Inbox, Shared Gallery, Love & Us, and Watch Together.\n• Refreshed the release signing key (install this APK directly once if updating from v1.8.248).",
-  "releaseDate": "2026-12-17T08:23:40Z"
+  "versionCode": 422,
+  "versionName": "1.8.250",
+  "tagName": "v1.8.250-422",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.250-422/app_update_422.apk",
+  "assetSize": 30678760,
+  "sha256": "1640972f9cd9b1eb8fa050d7bc8ba7a3db00041dfad8776144ad0e278edbeb1c",
+  "releaseNotes": "CherishChat v1.8.250\n• Background history and Shared Gallery recovery completes even after closing Cherish, with live sync status indicators\n• Faster Shared Gallery loading, right-aligned month item counts, and smoother scrolling with crisp photo loading\n• 120Hz animation smoothness, lower background battery drain, and stronger playback and multi-account sync stability",
+  "releaseDate": "2026-12-17T12:28:14Z"
 }
