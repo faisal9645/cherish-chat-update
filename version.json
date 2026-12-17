@@ -1,10 +1,10 @@
 {
-  "versionCode": 420,
-  "versionName": "1.8.248",
-  "tagName": "v1.8.248-420",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.248-420/app_update_420.apk",
-  "assetSize": 30658564,
-  "sha256": "57b4352ac3c8d6776378cf917e6a74c0a4df88067b5dadd362a83980092dccc9",
-  "releaseNotes": "CherishChat v1.8.248\n• Calls handle simultaneous dialing and network changes more reliably.\n• The first unread message plays one sound. Further messages update quietly until you open the chat.\n• Tap the camera for a photo or hold for video using your phone’s own camera controls.\n• Hug animations now show connected arms and hands through every squeeze.\n• Romantic and Doodle wallpapers use pure white in Day and pure black in Night.",
-  "releaseDate": "2026-12-17T03:23:24Z"
+  "versionCode": 421,
+  "versionName": "1.8.249",
+  "tagName": "v1.8.249-421",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.249-421/app_update_421.apk",
+  "assetSize": 30653900,
+  "sha256": "2df641c97b2d61b57e90ba440c57c990b5757225d33af6cd990c8b84e0864c0b",
+  "releaseNotes": "CherishChat v1.8.249\n• Restored chat row margins, Partner mode spacing, and matching appearance previews.\n• Smoother chat scrolling, voice playback, and lighter background work across Inbox, Shared Gallery, Love & Us, and Watch Together.\n• Refreshed the release signing key (install this APK directly once if updating from v1.8.248).",
+  "releaseDate": "2026-12-17T08:23:40Z"
 }
