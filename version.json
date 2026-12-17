@@ -1,10 +1,10 @@
 {
-  "versionCode": 422,
-  "versionName": "1.8.250",
-  "tagName": "v1.8.250-422",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.250-422/app_update_422.apk",
-  "assetSize": 30678760,
-  "sha256": "1640972f9cd9b1eb8fa050d7bc8ba7a3db00041dfad8776144ad0e278edbeb1c",
-  "releaseNotes": "CherishChat v1.8.250\n• Background history and Shared Gallery recovery completes even after closing Cherish, with live sync status indicators\n• Faster Shared Gallery loading, right-aligned month item counts, and smoother scrolling with crisp photo loading\n• 120Hz animation smoothness, lower background battery drain, and stronger playback and multi-account sync stability",
-  "releaseDate": "2026-12-17T12:28:14Z"
+  "versionCode": 423,
+  "versionName": "1.8.251",
+  "tagName": "v1.8.251-423",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.251-423/app_update_423.apk",
+  "assetSize": 30692392,
+  "sha256": "61bf9a2ff042139125e06e93aac364137378137cd00c2a6a143a1516804cbb1c",
+  "releaseNotes": "CherishChat v1.8.251\n• Match outgoing right-edge spacing when showing partner avatar only\n• Restore clean HeartChat status bar notification icon\n• Add live sync percentage and improve Shared Gallery sync reliability and Links layout\n• Smooth scrolling across Settings, Love Us, and Shared Gallery\n• Reorder App Theme choices (Auto first, System last) and remove Match tile option from chat card themes",
+  "releaseDate": "2026-12-17T14:11:05Z"
 }
