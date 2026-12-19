@@ -1,10 +1,10 @@
 {
-  "versionCode": 424,
-  "versionName": "1.8.252",
-  "tagName": "v1.8.252-424",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.252-424/app_update_424.apk",
-  "assetSize": 30723864,
-  "sha256": "405b09b016c17a9785ab456e9aec5a8adc3c3d34dd9e037c8eb15287ad74c1f3",
-  "releaseNotes": "CherishChat v1.8.252\n• Improved Shared Gallery sync accuracy across conversations and resumed scans\n• Fixed Everything and Today-only chat history recovery and mode switching",
-  "releaseDate": "2026-12-19T04:30:09Z"
+  "versionCode": 425,
+  "versionName": "1.8.253",
+  "tagName": "v1.8.253-425",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.253-425/app_update_425.apk",
+  "assetSize": 30717836,
+  "sha256": "143eda27281c9f4b52556f0900e8cb976ef71086a03db898400b47e4daa0e588",
+  "releaseNotes": "CherishChat v1.8.253\n• Removed Gallery Data Saver and Double-Tap Zoom toggle (double-tap photo zoom stays enabled with improved responsiveness)\n• improved registration status messages and stability",
+  "releaseDate": "2026-12-19T10:12:10Z"
 }
