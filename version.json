@@ -1,10 +1,10 @@
 {
-  "versionCode": 425,
-  "versionName": "1.8.253",
-  "tagName": "v1.8.253-425",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.253-425/app_update_425.apk",
-  "assetSize": 30717836,
-  "sha256": "143eda27281c9f4b52556f0900e8cb976ef71086a03db898400b47e4daa0e588",
-  "releaseNotes": "CherishChat v1.8.253\n• Removed Gallery Data Saver and Double-Tap Zoom toggle (double-tap photo zoom stays enabled with improved responsiveness)\n• improved registration status messages and stability",
-  "releaseDate": "2026-12-19T10:12:10Z"
+  "versionCode": 426,
+  "versionName": "1.8.254",
+  "tagName": "v1.8.254-426",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.254-426/app_update_426.apk",
+  "assetSize": 30754288,
+  "sha256": "b24bc292ba203478244814d7d76997d26b171c53ecba1387ccf76c8cb4ec0821",
+  "releaseNotes": "CherishChat v1.8.254\n• Optional Web Blue theme preset\n• Friends and Family contact tags\n• Tap any contact's colored heart to apply their theme color\n• Refined luxury Day and Dark color harmony",
+  "releaseDate": "2026-12-19T19:33:50Z"
 }
