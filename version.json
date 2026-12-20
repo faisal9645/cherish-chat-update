@@ -1,10 +1,10 @@
 {
-  "versionCode": 427,
-  "versionName": "1.8.255",
-  "tagName": "v1.8.255-427",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.255-427/app_update_427.apk",
-  "assetSize": 30819416,
-  "sha256": "be6e214320bea31e5a4585ca780b02eb3dc8eb5ae77710773fadfe8924b1fa5e",
-  "releaseNotes": "CherishChat v1.8.255\n• End-to-end encryption enabled by default for chats, media, calls, and Love & Us\n• Zero-knowledge Google Drive backup passphrase and 32-character recovery key support\n• Improved returning couple sign-in, automatic call routing, and adaptive layout polish",
-  "releaseDate": "2026-12-20T13:45:15Z"
+  "versionCode": 428,
+  "versionName": "1.8.256",
+  "tagName": "v1.8.256-428",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.256-428/app_update_428.apk",
+  "assetSize": 30852196,
+  "sha256": "a625d3313e2a43391b9e70d45659387e92a5d0a06ff9438f78deb21b6ffd6ec9",
+  "releaseNotes": "CherishChat v1.8.256\n• Faster, smoother Shared Gallery sync and stable chat image cards\n• Smoother chat keyboard transitions, immediate old chats in Everything mode, and accurate Calendar First chat date\n• White app theme color, partner heart badge, and top Shorts video controls\n• Share CherishChat partner invites via WhatsApp, Telegram, Instagram, and all apps\n• One-shot location sharing, unlocked profile photo controls, Photo Tree photo delete, and clean account deletion re-registration",
+  "releaseDate": "2026-12-20T18:40:25Z"
 }
