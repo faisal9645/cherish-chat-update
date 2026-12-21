@@ -1,10 +1,10 @@
 {
-  "versionCode": 431,
-  "versionName": "1.8.259",
-  "tagName": "v1.8.259-431",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.259-431/app_update_431.apk",
-  "assetSize": 30922240,
-  "sha256": "aed4c26d8939fe37618c097f3f4c678f363638cf65a3ddcb938cea1969005f27",
-  "releaseNotes": "CherishChat v1.8.259\n• Smoother keyboard scrolling in older chats\n• Faster and more reliable Shared Gallery sync\n• Responsive dialogs, call layout, and contrast fixes across screen sizes and themes\n• Polished luxury surfaces, cards, and motion across the app",
-  "releaseDate": "2026-12-21T08:55:31Z"
+  "versionCode": 432,
+  "versionName": "1.8.260",
+  "tagName": "v1.8.260-432",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.260-432/app_update_432.apk",
+  "assetSize": 30960492,
+  "sha256": "3674832fc5a8399cdbfed8c937035847ffd41ae0daf06f0c82b23b562cd82861",
+  "releaseNotes": "CherishChat v1.8.260\n• In-app Request Access and live approval check without leaving CherishChat\n• Cleaner Chat card themes, top-to-bottom light-to-dark chat gradients, and improved heading spacing\n• More reliable in-app OTA resume, message reminders, scheduled messages, and date reminder retries\n• Hardened encryption key persistence, honest sending status icon, accurate goodnight reminders, and instant Love widget loading",
+  "releaseDate": "2026-12-21T14:48:35Z"
 }
