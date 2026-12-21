@@ -1,10 +1,10 @@
 {
-  "versionCode": 429,
-  "versionName": "1.8.257",
-  "tagName": "v1.8.257-429",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.257-429/app_update_429.apk",
-  "assetSize": 30866288,
-  "sha256": "923328d095cdd93fde302bed8539d789aa1686ca480ca0bcbf1c4498ef102bfe",
-  "releaseNotes": "CherishChat v1.8.257\n• Faster chat and shared gallery loading with smoother scrolling\n• Refined chat photo loading and multi-photo card layout\n• Security and stability improvements",
-  "releaseDate": "2026-12-20T20:26:17Z"
+  "versionCode": 430,
+  "versionName": "1.8.258",
+  "tagName": "v1.8.258-430",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.258-430/app_update_430.apk",
+  "assetSize": 30893584,
+  "sha256": "1332b6cf002053182970ab18db59a537e022b45ff0ff2a5c784a6a91fab45a84",
+  "releaseNotes": "CherishChat v1.8.258\n• Improved recovery of shared photos and videos after interrupted downloads.\n• Improved handling of private attachments and call recordings.\n• Smoother chat scrolling, clearer controls and the original partner heart colour.",
+  "releaseDate": "2026-12-21T05:41:53Z"
 }
