@@ -1,10 +1,10 @@
 {
-  "versionCode": 435,
-  "versionName": "1.8.263",
-  "tagName": "v1.8.263-435",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.263-435/app_update_435.apk",
-  "assetSize": 31015026,
-  "sha256": "c4981596239269d84248f6c4c2ee2d06df72c76e2aedc043781781b4198c54a9",
-  "releaseNotes": "CherishChat v1.8.263\n• Phase 1 refined UI and motion\n• Android 16 target SDK 36\n• Direct Invite Your Partner sheet on Love & Us\n• Stop icon for voice preview and honest Love Nudge status\n• Offline Licenses & notices and child safety reporting\n• GIPHY compliance hardening and crash stability fixes",
-  "releaseDate": "2026-12-23T09:36:10Z"
+  "versionCode": 436,
+  "versionName": "1.8.264",
+  "tagName": "v1.8.264-436",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.264-436/app_update_436.apk",
+  "assetSize": 31014894,
+  "sha256": "7d523818e20cab52f5cae9f3f937fd515a65e880732efa0d2197021d570937b8",
+  "releaseNotes": "CherishChat v1.8.264\n• English labels for Sweet Love Notes stickers\n• Renamed Love Reels to Reels\n• Auth approval state, terms, OTP resend and retry fixes\n• Clean circular shadow for swipe-to-reply and steady go-to-bottom button\n• Hold-to-hug composer button defaults off for new users",
+  "releaseDate": "2026-12-23T10:27:51Z"
 }
