@@ -1,10 +1,10 @@
 {
-  "versionCode": 437,
-  "versionName": "1.8.265",
-  "tagName": "v1.8.265-437",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.265-437/CherishChat-1.8.265.apk",
-  "assetSize": 31013070,
-  "sha256": "5b7ed6c09aa6ebe016100be04f53621d5ba27bcc48dffef97547f6e2f0cdc494",
-  "releaseNotes": "CherishChat v1.8.265\n• No default birthday or together-since dates for new users\n• Cleared stale birthday cache on logout and account switch\n• New dates start unselected in the date picker\n• Renamed Couple Showcase labels to Status\n• Removed build number from Settings and downloaded APK filename",
-  "releaseDate": "2026-12-23T11:36:42Z"
+  "versionCode": 438,
+  "versionName": "1.8.266",
+  "tagName": "v1.8.266-438",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.266-438/CherishChat-1.8.266.apk",
+  "assetSize": 30937894,
+  "sha256": "dfcb1b240c08bae6a29cd781b1bda98ba1b0d31e7363582fb8f8094bf95070c1",
+  "releaseNotes": "CherishChat v1.8.266\n• One Continue with Google button for sign-in and new accounts\n• New accounts need only Google approval and a name (no SMS or browser)\n• Waiting for approval moves on by itself\n• Paste invite links or codes with automatic checking and a linked moment\n• Fixed header heart logo color in Extra Dark mode\n• Polished Love & Us cards, sheets, animations, and faster press feedback",
+  "releaseDate": "2026-12-23T17:21:36Z"
 }
