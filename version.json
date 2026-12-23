@@ -1,10 +1,10 @@
 {
-  "versionCode": 434,
-  "versionName": "1.8.262",
-  "tagName": "v1.8.262-434",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.262-434/app_update_434.apk",
-  "assetSize": 30904720,
-  "sha256": "de68265f7c8667129e96958f4370aeaee3192813665bd26a2dcf711e48ba62ae",
-  "releaseNotes": "CherishChat v1.8.262\n• Security & Privacy Dashboard improvements\n• Offline delivery & reply hygiene\n• Gallery recovery & call audio safety\n• 5-section Love & Us, Love Reels & Our Blend\n• 1,036 Daily Us questions, Emotional Check-In & Little Love Challenges\n• Onboarding & Waiting-for-Partner UX\n• Discreet widget privacy mode",
-  "releaseDate": "2026-12-23T01:26:21Z"
+  "versionCode": 435,
+  "versionName": "1.8.263",
+  "tagName": "v1.8.263-435",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.263-435/app_update_435.apk",
+  "assetSize": 31015026,
+  "sha256": "c4981596239269d84248f6c4c2ee2d06df72c76e2aedc043781781b4198c54a9",
+  "releaseNotes": "CherishChat v1.8.263\n• Phase 1 refined UI and motion\n• Android 16 target SDK 36\n• Direct Invite Your Partner sheet on Love & Us\n• Stop icon for voice preview and honest Love Nudge status\n• Offline Licenses & notices and child safety reporting\n• GIPHY compliance hardening and crash stability fixes",
+  "releaseDate": "2026-12-23T09:36:10Z"
 }
