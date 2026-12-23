@@ -1,10 +1,10 @@
 {
-  "versionCode": 436,
-  "versionName": "1.8.264",
-  "tagName": "v1.8.264-436",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.264-436/app_update_436.apk",
-  "assetSize": 31014894,
-  "sha256": "7d523818e20cab52f5cae9f3f937fd515a65e880732efa0d2197021d570937b8",
-  "releaseNotes": "CherishChat v1.8.264\n• English labels for Sweet Love Notes stickers\n• Renamed Love Reels to Reels\n• Auth approval state, terms, OTP resend and retry fixes\n• Clean circular shadow for swipe-to-reply and steady go-to-bottom button\n• Hold-to-hug composer button defaults off for new users",
-  "releaseDate": "2026-12-23T10:27:51Z"
+  "versionCode": 437,
+  "versionName": "1.8.265",
+  "tagName": "v1.8.265-437",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.265-437/CherishChat-1.8.265.apk",
+  "assetSize": 31013070,
+  "sha256": "5b7ed6c09aa6ebe016100be04f53621d5ba27bcc48dffef97547f6e2f0cdc494",
+  "releaseNotes": "CherishChat v1.8.265\n• No default birthday or together-since dates for new users\n• Cleared stale birthday cache on logout and account switch\n• New dates start unselected in the date picker\n• Renamed Couple Showcase labels to Status\n• Removed build number from Settings and downloaded APK filename",
+  "releaseDate": "2026-12-23T11:36:42Z"
 }
