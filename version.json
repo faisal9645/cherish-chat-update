@@ -1,10 +1,10 @@
 {
-  "versionCode": 433,
-  "versionName": "1.8.261",
-  "tagName": "v1.8.261-433",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.261-433/app_update_433.apk",
-  "assetSize": 28835474,
-  "sha256": "cce304532f55cc05d6c732edf317271d5dac7e563bce176baab62cff72bd0ec7",
-  "releaseNotes": "CherishChat v1.8.261\n• Photo Point Replies, Same Second Camera, Both Free Finder, and Voice Moment Reactions\n• Month Together & Anniversary Status Showcase cards and pinned About Us Couple Photoboard\n• Upgraded Photo Editor, larger Touch Here wave, expressive delivery effects, and handwritten notes\n• Faster Everything history & Shared Gallery sync, plus free-only call protection and lighter call audio",
-  "releaseDate": "2026-12-22T05:37:30Z"
+  "versionCode": 434,
+  "versionName": "1.8.262",
+  "tagName": "v1.8.262-434",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.262-434/app_update_434.apk",
+  "assetSize": 30904720,
+  "sha256": "de68265f7c8667129e96958f4370aeaee3192813665bd26a2dcf711e48ba62ae",
+  "releaseNotes": "CherishChat v1.8.262\n• Security & Privacy Dashboard improvements\n• Offline delivery & reply hygiene\n• Gallery recovery & call audio safety\n• 5-section Love & Us, Love Reels & Our Blend\n• 1,036 Daily Us questions, Emotional Check-In & Little Love Challenges\n• Onboarding & Waiting-for-Partner UX\n• Discreet widget privacy mode",
+  "releaseDate": "2026-12-23T01:26:21Z"
 }
