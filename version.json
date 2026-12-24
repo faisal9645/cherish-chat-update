@@ -1,10 +1,10 @@
 {
-  "versionCode": 439,
-  "versionName": "1.8.267",
-  "tagName": "v1.8.267-439",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.267-439/CherishChat-1.8.267.apk",
-  "assetSize": 31228662,
-  "sha256": "0bb1e4db91b40d5e8669b4a0a2dddfe69302744cc4b3af266f07d1a72187625f",
-  "releaseNotes": "CherishChat v1.8.267\n• Choose your chat's look: Classic, Compact or Spacious, separately for messages and the top bar\n• Arrange the icons at the top of the chat: show, hide and reorder Search, Gallery and Check After\n• Send files and videos up to 100 MB\n• The online dot follows your app color, or stays green if you prefer\n• Photo thumbnails glide along a smooth curve\n• More accurate online and last seen, faster message alerts and lighter data use\n• A changed name now shows everywhere\n• New share cards, sounds and default look, and smoother scrolling\n• Shared gallery keeps syncing in the background",
-  "releaseDate": "2026-12-24T00:59:13Z"
+  "versionCode": 440,
+  "versionName": "1.8.268",
+  "tagName": "v1.8.268-440",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.268-440/CherishChat-1.8.268.apk",
+  "assetSize": 31277848,
+  "sha256": "72db1efd255c7b2ba8092964c4536fd0c524b456ea10fbc62760543ba6624856",
+  "releaseNotes": "CherishChat v1.8.268\n• Smoother scrolling in your chats, on the Chats page and in the shared gallery\n• The shared gallery's title no longer shows a name\n• Auto Wake & Sleep is now on by default: at night your profile shows Asleep while your phone rests, and other people on CherishChat can see it. You can turn it off in Settings, Appearance & Chats\n• Classic corners are the new default in every chat layout. Pick another style under Corners & Chat Bubbles\n• A Check After time disappears by itself once it is over\n• Resetting your custom chat cards brings back your app color",
+  "releaseDate": "2026-12-24T09:07:45Z"
 }
