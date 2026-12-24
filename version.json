@@ -1,10 +1,10 @@
 {
-  "versionCode": 438,
-  "versionName": "1.8.266",
-  "tagName": "v1.8.266-438",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.266-438/CherishChat-1.8.266.apk",
-  "assetSize": 30937894,
-  "sha256": "dfcb1b240c08bae6a29cd781b1bda98ba1b0d31e7363582fb8f8094bf95070c1",
-  "releaseNotes": "CherishChat v1.8.266\n• One Continue with Google button for sign-in and new accounts\n• New accounts need only Google approval and a name (no SMS or browser)\n• Waiting for approval moves on by itself\n• Paste invite links or codes with automatic checking and a linked moment\n• Fixed header heart logo color in Extra Dark mode\n• Polished Love & Us cards, sheets, animations, and faster press feedback",
-  "releaseDate": "2026-12-23T17:21:36Z"
+  "versionCode": 439,
+  "versionName": "1.8.267",
+  "tagName": "v1.8.267-439",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.267-439/CherishChat-1.8.267.apk",
+  "assetSize": 31228662,
+  "sha256": "0bb1e4db91b40d5e8669b4a0a2dddfe69302744cc4b3af266f07d1a72187625f",
+  "releaseNotes": "CherishChat v1.8.267\n• Choose your chat's look: Classic, Compact or Spacious, separately for messages and the top bar\n• Arrange the icons at the top of the chat: show, hide and reorder Search, Gallery and Check After\n• Send files and videos up to 100 MB\n• The online dot follows your app color, or stays green if you prefer\n• Photo thumbnails glide along a smooth curve\n• More accurate online and last seen, faster message alerts and lighter data use\n• A changed name now shows everywhere\n• New share cards, sounds and default look, and smoother scrolling\n• Shared gallery keeps syncing in the background",
+  "releaseDate": "2026-12-24T00:59:13Z"
 }
