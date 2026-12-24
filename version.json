@@ -1,10 +1,10 @@
 {
-  "versionCode": 440,
-  "versionName": "1.8.268",
-  "tagName": "v1.8.268-440",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.268-440/CherishChat-1.8.268.apk",
-  "assetSize": 31277848,
-  "sha256": "72db1efd255c7b2ba8092964c4536fd0c524b456ea10fbc62760543ba6624856",
-  "releaseNotes": "CherishChat v1.8.268\n• Smoother scrolling in your chats, on the Chats page and in the shared gallery\n• The shared gallery's title no longer shows a name\n• Auto Wake & Sleep is now on by default: at night your profile shows Asleep while your phone rests, and other people on CherishChat can see it. You can turn it off in Settings, Appearance & Chats\n• Classic corners are the new default in every chat layout. Pick another style under Corners & Chat Bubbles\n• A Check After time disappears by itself once it is over\n• Resetting your custom chat cards brings back your app color",
-  "releaseDate": "2026-12-24T09:07:45Z"
+  "versionCode": 441,
+  "versionName": "1.8.269",
+  "tagName": "v1.8.269",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.269/CherishChat-1.8.269.apk",
+  "assetSize": 31301976,
+  "sha256": "3d246f4e363a345172d92bfef20fddfb3c214c31721d1d5d6ef730d650d57aa4",
+  "releaseNotes": "CherishChat v1.8.269\n• A new sign-in page and app lock: bigger, easier to reach with your thumb, with a soft light in your app color\n• Text fields, Chats, Love & Us and Settings look calmer and softer\n• Asleep is now shown only to your partner. Nobody else on CherishChat can see it\n• When you or a contact gets a new phone, new messages and calls are encrypted for it right away\n• Taking one photo out of a message keeps its caption readable\n• CherishChat uses less data, and pictures you have seen stay on your phone longer",
+  "releaseDate": "2026-12-24T12:18:11Z"
 }
