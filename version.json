@@ -1,10 +1,10 @@
 {
-  "versionCode": 443,
-  "versionName": "1.8.271",
-  "tagName": "v1.8.271",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.271/CherishChat-1.8.271.apk",
-  "assetSize": 31400416,
-  "sha256": "d27ec7a466511bf37f5e9deb7d516f0fb6de62365bc5e16e53f13c5ee0f781b3",
-  "releaseNotes": "CherishChat v1.8.271\n• Calls no longer end by themselves while they ring, start faster, and long calls hold their connection better\n• Calls and messages keep coming after another phone with your account signs out\n• Deleted messages are now removed from the server too, not only from both phones\n• View-once photos and videos leave the server once opened. Several are sent one by one, and one that couldn't load can be opened again\n• Restoring a backup with photos works again, and no longer uploads what is still there\n• Photos show in their own colours, without the white haze, and the photo strip spreads from the middle to both sides\n• Chat scrolls plainly again, without the 3D effect, and swiping a message to reply follows a soft curve\n• Reactions sit on the bottom edge of messages and photos\n• \"A week of love\" is switched on: a new wallpaper each day, until you choose one yourself\n• A voice message goes on, a little quieter, when another app makes a sound\n• \"Open when\" letters stay sealed until you break the seal, and a touch beside the window no longer loses a half-written letter or note\n• Notes, plans, places and dreams ask before they are removed for both of you\n• Yearly dates further ahead count down to the right year\n• Names, buttons and titles are no longer cut off on narrow phones or with large text, and windows look cleaner by day and in dark mode\n• The GIF tab is left out until GIFs can be sent",
-  "releaseDate": "2026-12-25T08:16:48Z"
+  "versionCode": 444,
+  "versionName": "1.8.272",
+  "tagName": "v1.8.272",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.272/CherishChat-1.8.272.apk",
+  "assetSize": 31428597,
+  "sha256": "1f8514b1b50dad18e9d5d97ffc3ba431479b7cad89761e53866f03362993e650",
+  "releaseNotes": "CherishChat v1.8.272\n• Security, E2EE keepsake protection, and App Lock notification privacy fixes\n• YouTube Shorts controls moved to the bottom only\n• Home widget, pairing, and performance improvements",
+  "releaseDate": "2026-12-25T20:45:48Z"
 }
