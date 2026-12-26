@@ -1,10 +1,10 @@
 {
-  "versionCode": 445,
-  "versionName": "1.8.273",
-  "tagName": "v1.8.273",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.273/CherishChat-1.8.273.apk",
-  "assetSize": 31430337,
-  "sha256": "374d38f66af6e9800d6d889bfcd2382411ea710ff9fcd9188ccce5c90eab11e6",
-  "releaseNotes": "CherishChat v1.8.273\n• Shared Gallery and Everything mode sync fixes (edits, stars, un-stars, deletions, recovery catch-up)\n• Breathing profile icon circle now follows active app theme color (green only in green mode)",
-  "releaseDate": "2026-12-25T22:28:46Z"
+  "versionCode": 446,
+  "versionName": "1.8.274",
+  "tagName": "v1.8.274",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.274/CherishChat-1.8.274.apk",
+  "assetSize": 37527295,
+  "sha256": "cc42dd80debfc83b1f3b7011e209fca48a12b3e7c33162a57b74a62e3004bbe5",
+  "releaseNotes": "CherishChat v1.8.274\n• Added zero-cost encrypted Keyboard GIFs and animated WebP support\n• Instant local message history on account switch and re-login\n• Native WebRTC calling readiness and stability improvements",
+  "releaseDate": "2026-12-26T09:16:20Z"
 }
