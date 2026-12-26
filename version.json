@@ -1,10 +1,10 @@
 {
-  "versionCode": 446,
-  "versionName": "1.8.274",
-  "tagName": "v1.8.274",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.274/CherishChat-1.8.274.apk",
-  "assetSize": 37527295,
-  "sha256": "cc42dd80debfc83b1f3b7011e209fca48a12b3e7c33162a57b74a62e3004bbe5",
-  "releaseNotes": "CherishChat v1.8.274\n• Added zero-cost encrypted Keyboard GIFs and animated WebP support\n• Instant local message history on account switch and re-login\n• Native WebRTC calling readiness and stability improvements",
-  "releaseDate": "2026-12-26T09:16:20Z"
+  "versionCode": 447,
+  "versionName": "1.8.275",
+  "tagName": "v1.8.275",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.275/CherishChat-1.8.275.apk",
+  "assetSize": 37531813,
+  "sha256": "c913414f55675220decdebdeca001cea85804ef4d7e8d80674ad234b84144843",
+  "releaseNotes": "CherishChat v1.8.275\n• Play-prep security hardening, VideoSendQuality Original 12 Mbps cap, Compose state & restricted API fixes, BSD-3 license notices",
+  "releaseDate": "2026-12-26T14:32:15Z"
 }
