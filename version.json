@@ -1,10 +1,10 @@
 {
-  "versionCode": 449,
-  "versionName": "1.8.277",
-  "tagName": "v1.8.277",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.277/CherishChat-1.8.277.apk",
-  "assetSize": 37531813,
-  "sha256": "b62e01f59803480077584e31bad1ae9b66bc5ffd6baf2d5ad1328b67ec7f16fc",
-  "releaseNotes": "CherishChat v1.8.277\n• Fix encrypted voice and video call connections and reconnects.",
-  "releaseDate": "2026-12-27T09:13:53Z"
+  "versionCode": 450,
+  "versionName": "1.8.278",
+  "tagName": "v1.8.278",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.278/CherishChat-1.8.278.apk",
+  "assetSize": 37785921,
+  "sha256": "c0d13eb17588d81e6bc2c32de8adbb28414d235ff8c647534c2d1ae9d9e33619",
+  "releaseNotes": "CherishChat v1.8.278\n• Restore encryption keys after reinstalling, unlock older messages with your partner, and keep encrypted calls working.",
+  "releaseDate": "2026-12-27T11:39:26Z"
 }
