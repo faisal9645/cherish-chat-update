@@ -1,10 +1,10 @@
 {
-  "versionCode": 452,
-  "versionName": "1.8.280",
-  "tagName": "v1.8.280",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.280/CherishChat-1.8.280.apk",
-  "assetSize": 37795225,
-  "sha256": "a3b35f8de763a197084c03a9d738d81db58fb7b8454fd01fba7c46320957997c",
-  "releaseNotes": "CherishChat v1.8.280\n• Tighter chat header spacing and small-screen icon sizing\n• Ad-free KLIPY GIF search and fullscreen attribution\n• Online green dot and Offline status in message notifications\n• Monochrome male and female default profile portraits\n• Anonymous heart counts on photo stories, optional gallery auto-save, pinned tabs, and swipe-up to chat",
-  "releaseDate": "2026-12-28T12:20:28Z"
+  "versionCode": 453,
+  "versionName": "1.8.281",
+  "tagName": "v1.8.281",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.281/CherishChat-1.8.281.apk",
+  "assetSize": 37801581,
+  "sha256": "7aec5e78c04dbe605451e7372940c1e4dbdab43f8dd89cd6706c2e1cb49136a2",
+  "releaseNotes": "CherishChat v1.8.281\n• Stories wording, instant anonymous heart counts, and top-right Calendar & Events with Next Special Day countdown\n• Brighter luminous monochrome male and female default portraits that update live\n• Pinned bottom tab bar with smooth slide and live swipe tracking, plus Chat tab swipe-up with a first-time hint\n• Smoother chat top and bottom jelly overscroll and bounce recovery\n• Cleaner Settings with zero duplicates and one Save new media to gallery switch (skipping GIPHY and KLIPY)",
+  "releaseDate": "2026-12-28T15:02:23Z"
 }
