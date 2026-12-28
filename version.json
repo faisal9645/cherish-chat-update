@@ -1,10 +1,10 @@
 {
-  "versionCode": 453,
-  "versionName": "1.8.281",
-  "tagName": "v1.8.281",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.281/CherishChat-1.8.281.apk",
-  "assetSize": 37801581,
-  "sha256": "7aec5e78c04dbe605451e7372940c1e4dbdab43f8dd89cd6706c2e1cb49136a2",
-  "releaseNotes": "CherishChat v1.8.281\n• Stories wording, instant anonymous heart counts, and top-right Calendar & Events with Next Special Day countdown\n• Brighter luminous monochrome male and female default portraits that update live\n• Pinned bottom tab bar with smooth slide and live swipe tracking, plus Chat tab swipe-up with a first-time hint\n• Smoother chat top and bottom jelly overscroll and bounce recovery\n• Cleaner Settings with zero duplicates and one Save new media to gallery switch (skipping GIPHY and KLIPY)",
-  "releaseDate": "2026-12-28T15:02:23Z"
+  "versionCode": 454,
+  "versionName": "1.8.282",
+  "tagName": "v1.8.282",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.282/CherishChat-1.8.282.apk",
+  "assetSize": 37836633,
+  "sha256": "33db236aba5e3a057668db48be8c51f44faa816fea82762d1f0e154e3a3a5e27",
+  "releaseNotes": "CherishChat v1.8.282\n• Upgraded Calendar & Plans hub with monthly grid, shared schedule, filters, and reminders\n• Added live synced heartbeat waveline along the bottom of Heartbeat Touch\n• Added jelly stretch and liquid wave animation when swiping up from Chat\n• Fixed Watch Together video rendering so playback shows picture with audio\n• Fixed partner celebration center heart icon glitch\n• Shortened floating appearance previews, enlarged chat top bar icons on larger screens, and refined default initials and Settings tab navigation",
+  "releaseDate": "2026-12-28T17:02:41Z"
 }
