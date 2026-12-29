@@ -1,10 +1,10 @@
 {
-  "versionCode": 456,
-  "versionName": "1.8.284",
-  "tagName": "v1.8.284",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.284/CherishChat-1.8.284.apk",
-  "assetSize": 38087209,
-  "sha256": "99b551ce66436295f55eb90455ccac54ebcb0b4eb13bfa62e47c7cb0a3a722de",
-  "releaseNotes": "CherishChat v1.8.284\n• New-couple pairing celebration chime\n• single animated launch entrance\n• swipe up on the center Chat tab from any tab\n• floating KLIPY badge over full-height GIF grid\n• faster message and media sending and receiving\n• video call preview, reconnection and stability fixes\n• App Language selection enabled with 30 languages\n• smoother incremental message sync and preloading",
-  "releaseDate": "2026-12-29T09:23:54Z"
+  "versionCode": 457,
+  "versionName": "1.8.285",
+  "tagName": "v1.8.285",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.285/CherishChat-1.8.285.apk",
+  "assetSize": 38107949,
+  "sha256": "8da28a909f16d5506649c3f71041d92245378f5e5cfbc3cc9078cfec6cbbbdc8",
+  "releaseNotes": "CherishChat v1.8.285\n• Fixed Watch Together embedded YouTube playback\n• Eliminated white blank flash before launch heart animation\n• Hardened WebRTC calling, incremental sync, media caching, and on-device detection",
+  "releaseDate": "2026-12-29T16:02:20Z"
 }
