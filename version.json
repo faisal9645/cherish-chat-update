@@ -1,10 +1,10 @@
 {
-  "versionCode": 454,
-  "versionName": "1.8.282",
-  "tagName": "v1.8.282",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.282/CherishChat-1.8.282.apk",
-  "assetSize": 37836633,
-  "sha256": "33db236aba5e3a057668db48be8c51f44faa816fea82762d1f0e154e3a3a5e27",
-  "releaseNotes": "CherishChat v1.8.282\n• Upgraded Calendar & Plans hub with monthly grid, shared schedule, filters, and reminders\n• Added live synced heartbeat waveline along the bottom of Heartbeat Touch\n• Added jelly stretch and liquid wave animation when swiping up from Chat\n• Fixed Watch Together video rendering so playback shows picture with audio\n• Fixed partner celebration center heart icon glitch\n• Shortened floating appearance previews, enlarged chat top bar icons on larger screens, and refined default initials and Settings tab navigation",
-  "releaseDate": "2026-12-28T17:02:41Z"
+  "versionCode": 455,
+  "versionName": "1.8.283",
+  "tagName": "v1.8.283",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.283/CherishChat-1.8.283.apk",
+  "assetSize": 37883761,
+  "sha256": "a40a80bc8ed5bfda67ee41dc875cf5b3cb16f6645da38ea0a74e50bac28c916f",
+  "releaseNotes": "CherishChat v1.8.283\n• Direct free WebRTC voice and video calling with legacy version compatibility\n• Upgraded CherishChat launch animation and header polish\n• Hold-to-record circular video notes with swipe-up lock\n• Reliable Google Drive backup restoration and deletion sync\n• Tap Love & Us again to scroll back to the top",
+  "releaseDate": "2026-12-29T00:03:57Z"
 }
