@@ -1,10 +1,10 @@
 {
-  "versionCode": 457,
-  "versionName": "1.8.285",
-  "tagName": "v1.8.285",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.285/CherishChat-1.8.285.apk",
-  "assetSize": 38107949,
-  "sha256": "8da28a909f16d5506649c3f71041d92245378f5e5cfbc3cc9078cfec6cbbbdc8",
-  "releaseNotes": "CherishChat v1.8.285\n• Fixed Watch Together embedded YouTube playback\n• Eliminated white blank flash before launch heart animation\n• Hardened WebRTC calling, incremental sync, media caching, and on-device detection",
-  "releaseDate": "2026-12-29T16:02:20Z"
+  "versionCode": 458,
+  "versionName": "1.8.286",
+  "tagName": "v1.8.286",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.286/CherishChat-1.8.286.apk",
+  "assetSize": 38192365,
+  "sha256": "5fba3305e63e1ab19dfe0060f8210e387365b76c3146f8dbc477de228969b8a0",
+  "releaseNotes": "CherishChat v1.8.286\n• Added 11 popular app theme palettes and exact dark-mode colors\n• Refined Dark and AMOLED visibility with neutral outlines and contrast tokens\n• Added opt-in Adaptive Wallpaper colors with live preview\n• Upgraded notifications with Mark Read, Mute, and in-app banner\n• Instant circle video sending with orbital progress ring and faster sends without clock icon\n• Added Good Night message time customization and Our Home couple card\n• Upgraded About Us scrapbook, liquid tab transitions, and chat gallery save",
+  "releaseDate": "2026-12-29T21:08:51Z"
 }
