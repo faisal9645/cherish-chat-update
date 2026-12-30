@@ -1,10 +1,10 @@
 {
-  "versionCode": 459,
-  "versionName": "1.8.287",
-  "tagName": "v1.8.287",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.287/CherishChat-1.8.287.apk",
-  "assetSize": 38258925,
-  "sha256": "ed4b6ba7007aedc6d8ab1894f4fb708b24b9fac70cec82fcdee844f87d89021e",
-  "releaseNotes": "CherishChat v1.8.287\n• Unified app color palette with color-matched gradients for presets and custom color picker\n• Clean tab screen switching keeping liquid animation on the floating tab bar only\n• Smoother 120Hz animations with reduced lag across Chat, Love & Us, Calls, Recaps, and Settings\n• Added first-time Quick Gestures guide and animated contextual gesture tips",
-  "releaseDate": "2026-12-30T09:09:39Z"
+  "versionCode": 460,
+  "versionName": "1.8.288",
+  "tagName": "v1.8.288",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.288/CherishChat-1.8.288.apk",
+  "assetSize": 38428637,
+  "sha256": "a81209c584e0221803ce460444928661e431e59ebe802f47497e10977a1e0925",
+  "releaseNotes": "CherishChat v1.8.288\n• Cherish Studio with story sharing, Anniversary Book & Atmosphere, Cherish Couples Camera with handwritten notes in attachments, stronger safety-number key-change protection, Privacy Dashboard & local Security Activity, plus performance and reliability fixes.",
+  "releaseDate": "2026-12-30T16:03:19Z"
 }
