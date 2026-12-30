@@ -1,10 +1,10 @@
 {
-  "versionCode": 458,
-  "versionName": "1.8.286",
-  "tagName": "v1.8.286",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.286/CherishChat-1.8.286.apk",
-  "assetSize": 38192365,
-  "sha256": "5fba3305e63e1ab19dfe0060f8210e387365b76c3146f8dbc477de228969b8a0",
-  "releaseNotes": "CherishChat v1.8.286\n• Added 11 popular app theme palettes and exact dark-mode colors\n• Refined Dark and AMOLED visibility with neutral outlines and contrast tokens\n• Added opt-in Adaptive Wallpaper colors with live preview\n• Upgraded notifications with Mark Read, Mute, and in-app banner\n• Instant circle video sending with orbital progress ring and faster sends without clock icon\n• Added Good Night message time customization and Our Home couple card\n• Upgraded About Us scrapbook, liquid tab transitions, and chat gallery save",
-  "releaseDate": "2026-12-29T21:08:51Z"
+  "versionCode": 459,
+  "versionName": "1.8.287",
+  "tagName": "v1.8.287",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.287/CherishChat-1.8.287.apk",
+  "assetSize": 38258925,
+  "sha256": "ed4b6ba7007aedc6d8ab1894f4fb708b24b9fac70cec82fcdee844f87d89021e",
+  "releaseNotes": "CherishChat v1.8.287\n• Unified app color palette with color-matched gradients for presets and custom color picker\n• Clean tab screen switching keeping liquid animation on the floating tab bar only\n• Smoother 120Hz animations with reduced lag across Chat, Love & Us, Calls, Recaps, and Settings\n• Added first-time Quick Gestures guide and animated contextual gesture tips",
+  "releaseDate": "2026-12-30T09:09:39Z"
 }
