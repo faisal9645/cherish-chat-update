@@ -1,10 +1,10 @@
 {
-  "versionCode": 462,
-  "versionName": "1.8.290",
-  "tagName": "v1.8.290",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.290/CherishChat-1.8.290.apk",
-  "assetSize": 24785670,
-  "sha256": "3700b8813d6126f2afd6031950b60962b201658903dd4cd0b8fc700a140dd290",
-  "releaseNotes": "CherishChat v1.8.290\n• Cherish has its own sounds now, for calls, messages and recordings\n• A warmer camera, circle videos and video player\n• Anniversary cards and pages appear on the day itself, and the day before to get ready\n• Fixed a crash when starting voice and video calls, and calls now reconnect after a weak connection\n• Watch Together fills the whole screen in landscape\n• Clearer text and buttons by day, in Dark mode and in Good Night\n• Arabic and Urdu: sliding to answer a call or to discard a voice note works the right way round\n• Smoother chat and shared gallery\n• More reliable recovery of encrypted messages after reinstalling",
-  "releaseDate": "2026-12-31T16:18:52Z"
+  "versionCode": 463,
+  "versionName": "1.8.291",
+  "tagName": "v1.8.291",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.291/CherishChat-1.8.291.apk",
+  "assetSize": 24859702,
+  "sha256": "307d9da3d115f3cd4aa7935c6b9fe2c5a1919bcd2b61278c4fcab0f382fca090",
+  "releaseNotes": "CherishChat v1.8.291\n• Dark mode without grey: deep black cards with a soft edge of light, richer colours, and your partner's messages in your app colour\n• Messages written without a connection send themselves as soon as it is back, and are never stuck until a restart\n• Notifications count unread messages and stay after the phone restarts\n• Calls reconnect more reliably, and the camera turns off when it should\n• Backup & Recovery shows what would bring your messages back on a new phone, and the next thing to do\n• Google Drive backups continue after a dropped connection, and restores bring your messages back first\n• Old messages unlock more reliably after changing phones or reinstalling\n• The glass header and typing bar stay smooth while the keyboard opens and closes",
+  "releaseDate": "2027-01-01T00:08:19Z"
 }
