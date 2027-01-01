@@ -1,10 +1,10 @@
 {
-  "versionCode": 463,
-  "versionName": "1.8.291",
-  "tagName": "v1.8.291",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.291/CherishChat-1.8.291.apk",
-  "assetSize": 24859702,
-  "sha256": "307d9da3d115f3cd4aa7935c6b9fe2c5a1919bcd2b61278c4fcab0f382fca090",
-  "releaseNotes": "CherishChat v1.8.291\n• Dark mode without grey: deep black cards with a soft edge of light, richer colours, and your partner's messages in your app colour\n• Messages written without a connection send themselves as soon as it is back, and are never stuck until a restart\n• Notifications count unread messages and stay after the phone restarts\n• Calls reconnect more reliably, and the camera turns off when it should\n• Backup & Recovery shows what would bring your messages back on a new phone, and the next thing to do\n• Google Drive backups continue after a dropped connection, and restores bring your messages back first\n• Old messages unlock more reliably after changing phones or reinstalling\n• The glass header and typing bar stay smooth while the keyboard opens and closes",
-  "releaseDate": "2027-01-01T00:08:19Z"
+  "versionCode": 464,
+  "versionName": "1.8.292",
+  "tagName": "v1.8.292",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.292/CherishChat-1.8.292.apk",
+  "assetSize": 25112040,
+  "sha256": "dc1fa7e23b239bd7decef3c33d3f9dbea0d11fa1db3622a1a12ae378bf11ef1b",
+  "releaseNotes": "CherishChat v1.8.292\n• A calm new camera in your app's colour, with looks shown live and HD for circle videos\n• A new first page, and the logo matches your app's colour everywhere\n• Gallery thumbnails load in the background and follow your download settings\n• View Once and blurred photos no longer leave their caption in the chat\n• An unsent voice note, a reply and a chosen file stay with the chat they belong to\n• Switching the camera can no longer lose photos or a circle video you haven't sent\n• Deleting an account finishes reliably, even when the connection drops",
+  "releaseDate": "2027-01-01T08:43:16Z"
 }
