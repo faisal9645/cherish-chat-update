@@ -1,10 +1,10 @@
 {
-  "versionCode": 464,
-  "versionName": "1.8.292",
-  "tagName": "v1.8.292",
-  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.292/CherishChat-1.8.292.apk",
-  "assetSize": 25112040,
-  "sha256": "dc1fa7e23b239bd7decef3c33d3f9dbea0d11fa1db3622a1a12ae378bf11ef1b",
-  "releaseNotes": "CherishChat v1.8.292\n• A calm new camera in your app's colour, with looks shown live and HD for circle videos\n• A new first page, and the logo matches your app's colour everywhere\n• Gallery thumbnails load in the background and follow your download settings\n• View Once and blurred photos no longer leave their caption in the chat\n• An unsent voice note, a reply and a chosen file stay with the chat they belong to\n• Switching the camera can no longer lose photos or a circle video you haven't sent\n• Deleting an account finishes reliably, even when the connection drops",
-  "releaseDate": "2027-01-01T08:43:16Z"
+  "versionCode": 465,
+  "versionName": "1.8.293",
+  "tagName": "v1.8.293",
+  "downloadUrl": "https://github.com/faisal9645/cherish-chat-update/releases/download/v1.8.293/CherishChat-1.8.293.apk",
+  "assetSize": 25067760,
+  "sha256": "e6d7ac9ee562e46c19f3c09f24d640d1b3d7cec971d625e2f52e71e36e0bb5f5",
+  "releaseNotes": "CherishChat v1.8.293\n• Every colour is bright by day, with the original Cherish blue in the app and on its icon, and deep colours are for the night only\n• Cherish opens with one splash, without a white or black flash\n• One soft sound when you start a voice message or a circle video, not two\n• A voice message keeps its size while it plays\n• Calls now connect between a phone that shares its hotspot and the phone connected to it, and start a little sooner\n• The camera keeps every photo just as you took it, and the Same Second Camera is now inside it\n• Turn FLAMES on or off for both of you in Settings\n• Watch Together can fill the whole screen, pinch or tap the zoom button\n• Going back is simple again, voice clips in Watch Together are no longer lost, and very large albums are deleted completely",
+  "releaseDate": "2027-01-02T05:15:40Z"
 }
